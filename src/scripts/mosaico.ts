@@ -27,7 +27,9 @@ export function iniciarMosaico() {
       // Las medidas de la celda las pone el CSS y no cambian con el zoom.
       const { offsetWidth: celdaAncho, offsetHeight: celdaAlto } = centro;
       const inicial = Math.min(1, (ancho - 40) / celdaAncho, (alto - 40) / celdaAlto);
-      const final = (ancho * ANCHO_FINAL[movil.matches ? 'movil' : 'escritorio']) / celdaAncho;
+      let final = (ancho * ANCHO_FINAL[movil.matches ? 'movil' : 'escritorio']) / celdaAncho;
+      // En teléfono la rejilla termina entera a lo alto: cortada se confunde con la sección siguiente.
+      if (movil.matches) final = Math.min(final, (alto - 32) / centro.parentElement!.offsetHeight);
       const zoom = suavizar(acotar(avance / 0.75));
 
       mosaico.style.setProperty('--escala', String(inicial + (final - inicial) * zoom));

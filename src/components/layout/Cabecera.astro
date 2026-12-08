@@ -6,15 +6,15 @@ import { NAVEGACION, SITIO } from '@/data/sitio';
 ---
 
 <header class="sticky top-0 z-10 bg-fondo shadow-[0_1px_0_var(--linea)]">
-  <div class="flex h-[68px] items-center gap-8 px-[clamp(16px,3vw,40px)]">
+  <div class="flex h-[68px] items-center gap-8 max-[400px]:gap-3 px-[clamp(16px,3vw,40px)]">
     <a href="/" aria-label="Kiñe, inicio"><Marca /></a>
     <nav class="flex gap-[26px] text-[15px] max-[1060px]:hidden" aria-label="Secciones">
       {NAVEGACION.map(({ texto, href }) => <a class="hover:text-acento" href={href}>{texto}</a>)}
     </nav>
-    <div class="ml-auto flex items-center gap-2.5">
+    <div class="ml-auto flex items-center gap-2.5 max-[400px]:gap-1.5">
       <BotonTema />
       <Boton href="#como-se-conecta" variante="contorno" class="max-[1060px]:hidden">Ver cómo funciona</Boton>
-      <Boton href={SITIO.rutaDemo}>Agendar demo</Boton>
+      <Boton href={SITIO.rutaDemo} class="max-[400px]:px-4">Agendar demo</Boton>
     </div>
   </div>
 </header>
