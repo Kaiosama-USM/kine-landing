@@ -1,5 +1,6 @@
 ---
-import '../styles/global.css';
+import '@/styles/global.css';
+import { SITIO } from '@/data/sitio';
 
 interface Props {
   title: string;
@@ -11,14 +12,24 @@ const { title, description = 'Kiñe by Coworkers.cl: aprendizaje adaptativo sobr
 ---
 
 <!doctype html>
-<html lang="es">
+<html lang="es-CL">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
+    <meta name="theme-color" content="" />
     <title>{title}</title>
+    <!-- El tema se fija antes del primer pintado para que no haya destello. -->
+    <script is:inline define:vars={{ clave: SITIO.claveTema }}>
+      let tema = null;
+      try {
+        tema = localStorage.getItem(clave);
+      } catch {}
+      tema ??= 'light';
+      document.documentElement.dataset.theme = tema;
+    </script>
   </head>
-  <body class="min-h-screen bg-white text-slate-900 antialiased">
+  <body class="min-h-screen overflow-x-clip antialiased">
     <slot />
   </body>
 </html>

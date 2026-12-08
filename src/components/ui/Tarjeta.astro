@@ -1,0 +1,26 @@
+---
+import type { ColorTarjeta } from '@/data/tarjetas';
+
+interface Props {
+  color: ColorTarjeta;
+  titulo: string;
+}
+
+const { color, titulo } = Astro.props;
+
+// Clases completas para que Tailwind las encuentre al compilar.
+const fondos: Record<ColorTarjeta, string> = {
+  'lila-suave': 'bg-lila-suave',
+  'menta-suave': 'bg-menta-suave',
+  'ambar-suave': 'bg-ambar-suave',
+  'celeste-suave': 'bg-celeste-suave',
+};
+---
+
+<article class="flex flex-col gap-2.5 rounded-[20px] bg-elevado px-4 pt-4 pb-6 text-[15px] text-tenue">
+  <div class:list={['mb-2 grid h-[150px] place-items-center rounded-xl text-sobre-suave', fondos[color]]}>
+    <slot name="muestra" />
+  </div>
+  <h3 class="px-2 text-[20px]">{titulo}</h3>
+  <p class="px-2"><slot /></p>
+</article>

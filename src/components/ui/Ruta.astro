@@ -1,0 +1,26 @@
+---
+// Pasos en orden, unidos como los nodos del mapa de Kiñe.
+// En pantallas angostas la ruta pasa de horizontal a vertical.
+import type { Paso } from '@/data/pasos';
+
+interface Props {
+  pasos: Paso[];
+  class?: string;
+}
+
+const { pasos, class: clase } = Astro.props;
+---
+
+<ol class:list={['grid grid-cols-4 gap-8 text-left max-[760px]:grid-cols-1', clase]}>
+  {pasos.map((paso, i) => (
+    <li class="group relative before:absolute before:top-[21px] before:-right-5 before:left-14 before:h-0.5 before:bg-lila/40 last:before:hidden max-[760px]:grid max-[760px]:grid-cols-[44px_1fr] max-[760px]:gap-x-5 max-[760px]:before:top-14 max-[760px]:before:right-auto max-[760px]:before:-bottom-5 max-[760px]:before:left-[21px] max-[760px]:before:h-auto max-[760px]:before:w-0.5">
+      <span class="grid size-11 place-items-center rounded-full border-2 border-lila text-[16px] font-semibold text-texto transition-[scale,background-color,color] duration-300 group-hover:scale-120 group-hover:bg-lila group-hover:text-noche" aria-hidden="true">
+        {i + 1}
+      </span>
+      <div class="mt-6 origin-top-left transition-[scale] duration-300 group-hover:scale-105 max-[760px]:mt-2">
+        <h3 class="text-[20px]">{paso.titulo}</h3>
+        <p class="mt-2.5 text-[15px]">{paso.texto}</p>
+      </div>
+    </li>
+  ))}
+</ol>

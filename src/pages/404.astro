@@ -1,13 +1,14 @@
 ---
-import Layout from '../layouts/Layout.astro';
+import Layout from '@/layouts/Layout.astro';
+import Boton from '@/components/ui/Boton.astro';
 ---
 
 <Layout title="Página no encontrada · Kiñe">
   <main class="grid min-h-screen place-items-center px-6 text-center">
     <div>
-      <h1 class="text-4xl font-bold tracking-tight">404</h1>
-      <p class="mt-3 text-slate-600">Esta página no existe.</p>
-      <a class="mt-6 inline-block underline" href="/">Volver al inicio</a>
+      <h1 class="text-4xl">Esta página no existe</h1>
+      <p class="mt-3 mb-8">Revisa la dirección o vuelve al inicio.</p>
+      <Boton href="/">Volver al inicio</Boton>
     </div>
   </main>
 </Layout>

@@ -1,0 +1,35 @@
+---
+// La pantalla principal de la portada se aleja al hacer scroll y queda rodeada de las demás pantallas.
+// En teléfonos usa capturas verticales y celdas más angostas. Sin JavaScript, en pantallas muy
+// bajas o con movimiento reducido se ve como una rejilla normal.
+import Captura from '@/components/ui/Captura.astro';
+import { CAPTURAS, type NombreCaptura } from '@/data/capturas';
+
+const principal: NombreCaptura = 'estudiante-mapa';
+const alrededor = (Object.keys(CAPTURAS) as NombreCaptura[]).filter((nombre) => nombre !== principal);
+---
+
+<div class="group/mosaico mt-14 data-activo:mt-6 data-activo:h-[280vh] max-[900px]:data-activo:h-[240vh]" data-mosaico>
+  <div
+    class="px-5 group-data-activo/mosaico:sticky group-data-activo/mosaico:top-[68px] group-data-activo/mosaico:h-[calc(100svh-68px)] group-data-activo/mosaico:overflow-hidden group-data-activo/mosaico:px-0"
+    data-mosaico-marco
+  >
+    <div class="mx-auto grid max-w-[1060px] grid-cols-2 gap-4 group-data-activo/mosaico:absolute group-data-activo/mosaico:top-1/2 group-data-activo/mosaico:left-1/2 group-data-activo/mosaico:max-w-none group-data-activo/mosaico:-translate-1/2 group-data-activo/mosaico:scale-(--escala) group-data-activo/mosaico:grid-cols-[repeat(3,1060px)] group-data-activo/mosaico:auto-rows-[596px] group-data-activo/mosaico:gap-[70px] max-[900px]:group-data-activo/mosaico:grid-cols-[repeat(3,360px)] max-[900px]:group-data-activo/mosaico:auto-rows-[640px] max-[900px]:group-data-activo/mosaico:gap-6 max-[600px]:grid-cols-1 max-[600px]:group-data-activo/mosaico:grid-cols-[repeat(3,360px)]">
+      <div class="col-span-full group-data-activo/mosaico:col-span-1 group-data-activo/mosaico:col-start-2 group-data-activo/mosaico:row-start-2" data-mosaico-centro>
+        <Captura nombre={principal} class="group-data-activo/mosaico:h-full group-data-activo/mosaico:object-cover" prioridad />
+      </div>
+      {alrededor.map((nombre, i) => (
+        <Captura nombre={nombre} class={[
+          // Sin efecto, en teléfonos bastan tres para no alargar la página.
+          i > 2 && 'max-[600px]:hidden max-[600px]:group-data-activo/mosaico:block',
+          'group-data-activo/mosaico:h-full group-data-activo/mosaico:object-cover group-data-activo/mosaico:object-top group-data-activo/mosaico:opacity-(--aparicion)',
+        ].filter(Boolean).join(' ')} />
+      ))}
+    </div>
+  </div>
+</div>
+
+<script>
+  import { iniciarMosaico } from '@/scripts/mosaico';
+  iniciarMosaico();
+</script>

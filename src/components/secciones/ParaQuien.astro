@@ -1,0 +1,34 @@
+---
+import Seccion from '@/components/ui/Seccion.astro';
+import TituloSeccion from '@/components/ui/TituloSeccion.astro';
+import Pestanas from '@/components/ui/Pestanas.astro';
+import Panel from '@/components/ui/Panel.astro';
+import Captura from '@/components/ui/Captura.astro';
+import { ROLES } from '@/data/roles';
+---
+
+<Seccion id="para-quien">
+  <TituloSeccion titulo="Una vista para cada persona del curso">
+    Las pantallas muestran datos de ejemplo.
+  </TituloSeccion>
+
+  <Pestanas etiqueta="Rol" opciones={ROLES} />
+
+  {ROLES.map((rol, i) => (
+    <Panel
+      class="grid grid-cols-[minmax(0,1fr)_minmax(0,2fr)] items-center gap-10 p-[clamp(20px,4vw,48px)] max-[860px]:grid-cols-1"
+      role="tabpanel"
+      id={`panel-${rol.id}`}
+      aria-labelledby={`tab-${rol.id}`}
+      hidden={i !== 0}
+    >
+      <div>
+        <h3 class="mb-5 text-[28px]">{rol.titulo}</h3>
+        <ul>
+          {rol.puntos.map((punto) => <li class="border-t border-linea py-[11px] text-[15px] text-texto">{punto}</li>)}
+        </ul>
+      </div>
+      <Captura nombre={rol.captura} />
+    </Panel>
+  ))}
+</Seccion>

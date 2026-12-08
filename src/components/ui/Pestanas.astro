@@ -1,0 +1,30 @@
+---
+// Cada opción controla el elemento con id `panel-{id}`, que dibuja quien usa el componente.
+interface Props {
+  etiqueta: string;
+  opciones: { id: string; nombre: string }[];
+}
+
+const { etiqueta, opciones } = Astro.props;
+---
+
+<div class="mb-8 flex flex-wrap justify-center gap-2.5" role="tablist" aria-label={etiqueta} data-pestanas>
+  {opciones.map(({ id, nombre }, i) => (
+    <button
+      type="button"
+      role="tab"
+      id={`tab-${id}`}
+      class="rounded-full border border-linea px-6 py-[11px] text-[15px] text-texto aria-selected:border-marca aria-selected:bg-marca aria-selected:text-white"
+      aria-controls={`panel-${id}`}
+      aria-selected={i === 0 ? 'true' : 'false'}
+      tabindex={i === 0 ? 0 : -1}
+    >
+      {nombre}
+    </button>
+  ))}
+</div>
+
+<script>
+  import { iniciarPestanas } from '@/scripts/pestanas';
+  iniciarPestanas();
+</script>

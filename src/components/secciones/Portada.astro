@@ -1,0 +1,20 @@
+---
+import { SITIO } from '@/data/sitio';
+import Boton from '@/components/ui/Boton.astro';
+import MosaicoProducto from '@/components/portada/MosaicoProducto.astro';
+---
+
+<section class="pt-[clamp(56px,8vw,96px)] text-center">
+  <div class="px-5">
+    <p class="text-[22px] font-bold text-acento">Kiñe <a class="text-[16px] font-normal text-tenue underline decoration-linea underline-offset-4 transition-colors hover:text-acento hover:decoration-current" href={SITIO.web}>by Coworkers.cl</a></p>
+    <h1 class="mt-4 text-[clamp(38px,6.6vw,78px)] leading-[1.08] tracking-[-0.04em]">
+      El profesor guía<br />El mapa orienta
+    </h1>
+    <p class="mx-auto mt-6 mb-8 max-w-[46ch] text-[21px]">
+      Convierte cada curso de Moodle en una ruta donde estudiantes y profesores ven el mismo avance.
+    </p>
+    <Boton href={SITIO.rutaDemo} grande>Agendar demo</Boton>
+    <p class="mt-3.5 text-sm/[1.6]">Moodle sigue siendo tu sistema académico oficial</p>
+  </div>
+  <div class="text-left"><MosaicoProducto /></div>
+</section>

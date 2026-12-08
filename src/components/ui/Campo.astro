@@ -1,0 +1,21 @@
+---
+interface Props {
+  etiqueta: string;
+  nombre: string;
+  tipo?: 'text' | 'email';
+  autocompletar: 'name' | 'email' | 'organization';
+}
+
+const { etiqueta, nombre, tipo = 'text', autocompletar } = Astro.props;
+---
+
+<label class="grid gap-1.5 text-sm/[1.6] text-texto">
+  {etiqueta}
+  <input
+    class="min-h-12 rounded-[10px] border border-linea bg-fondo px-4 dark:border-tenue/40 dark:bg-superficie"
+    type={tipo}
+    name={nombre}
+    autocomplete={autocompletar}
+    required
+  />
+</label>

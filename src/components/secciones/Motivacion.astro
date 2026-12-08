@@ -1,0 +1,21 @@
+---
+import Seccion from '@/components/ui/Seccion.astro';
+import TituloSeccion from '@/components/ui/TituloSeccion.astro';
+import Rejilla from '@/components/ui/Rejilla.astro';
+import Tarjeta from '@/components/ui/Tarjeta.astro';
+import { MOTIVACION } from '@/data/tarjetas';
+---
+
+<Seccion>
+  <TituloSeccion titulo="Ganas de volver mañana">
+    La gamificación acompaña el avance. Los valores son de ejemplo.
+  </TituloSeccion>
+  <Rejilla tipo="tarjetas" class="[--elevado:var(--superficie)]">
+    {MOTIVACION.map((item) => (
+      <Tarjeta color={item.color} titulo={item.titulo}>
+        <span slot="muestra" class="text-4xl/[1.6] font-semibold tracking-[-0.03em]" aria-hidden="true">{item.muestra}</span>
+        {item.texto}
+      </Tarjeta>
+    ))}
+  </Rejilla>
+</Seccion>

@@ -1,0 +1,19 @@
+---
+import Seccion from '@/components/ui/Seccion.astro';
+import TituloSeccion from '@/components/ui/TituloSeccion.astro';
+import Rejilla from '@/components/ui/Rejilla.astro';
+import { ETAPAS } from '@/data/etapas';
+---
+
+<Seccion>
+  <TituloSeccion titulo="Parte con una asignatura" />
+  <Rejilla como="ol" tipo="etapas">
+    {ETAPAS.map(({ titulo, texto }, i) => (
+      <li class="rounded-[20px] bg-superficie p-7 text-[15px]">
+        <span class="mb-5 grid size-9 place-items-center rounded-full bg-texto text-fondo" aria-hidden="true">{i + 1}</span>
+        <h3 class="mb-2 text-[20px]">{titulo}</h3>
+        <p>{texto}</p>
+      </li>
+    ))}
+  </Rejilla>
+</Seccion>

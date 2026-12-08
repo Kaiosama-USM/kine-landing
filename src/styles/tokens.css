@@ -1,0 +1,59 @@
+/* Colores de Coworkers.cl sobre un fondo blanco. El claro es el predeterminado.
+   Todo color del sitio se define aquí; los componentes no usan valores sueltos. */
+:root {
+  color-scheme: light;
+
+  /* Cambian con el tema */
+  --fondo: #ffffff;
+  --superficie: #f4f4f7;
+  --elevado: #ffffff;
+  --texto: #12141e;
+  --tenue: #4d4f63;
+  --linea: #e3e3ea;
+  --acento: #522f9d;
+  --acento-fuerte: #6a45bb;
+  --sombra: 0 24px 70px -30px rgb(18 20 30 / 30%);
+
+  --sobre-suave: #12141e;
+
+  /* Colores de marca y de las secciones oscuras */
+  --marca: #522f9d;
+  --marca-hover: #6a45bb;
+  --noche: #0b0c13;
+  --lila: #b9aeee;
+  --lila-suave: #dcd6f6;
+  --menta-suave: #c5ead9;
+  --ambar-suave: #ffe0b0;
+  --celeste-suave: #cbe0fa;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --fondo: #0f101a;
+  --superficie: #181a29;
+  --elevado: #212338;
+  --texto: #ececf3;
+  --tenue: #b4b5c8;
+  --linea: #2f3149;
+  --acento: #a99cf0;
+  --acento-fuerte: #c6bdf7;
+  --sombra: 0 24px 70px -30px rgb(0 0 0 / 80%);
+
+  /* El morado de marca se aclara para destacar sobre el fondo oscuro */
+  --marca: #6c4bd0;
+  --marca-hover: #7a5bdc;
+  /* La banda oscura se separa del fondo siendo algo más clara */
+  --noche: #161728;
+  /* Pasteles suaves en versión profunda, con texto claro */
+  --sobre-suave: #ececf3;
+  --lila-suave: #2f2955;
+  --menta-suave: #173a33;
+  --ambar-suave: #44321a;
+  --celeste-suave: #1a3254;
+}
+
+/* Secciones oscuras en cualquier tema */
+.banda-oscura {
+  --texto: #f4f4f7;
+  --tenue: #c4c4d1;
+}

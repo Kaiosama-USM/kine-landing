@@ -1,0 +1,11 @@
+---
+import Ruta from '@/components/ui/Ruta.astro';
+import { PASOS } from '@/data/pasos';
+---
+
+<section class="banda-oscura seccion bg-noche text-center text-tenue" id="como-se-conecta">
+  <div class="contenedor">
+    <h2 class="titular">De tu curso a una ruta,<br />en cuatro pasos</h2>
+    <Ruta pasos={PASOS} class="mt-16" />
+  </div>
+</section>

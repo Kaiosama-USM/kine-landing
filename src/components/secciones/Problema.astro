@@ -1,0 +1,28 @@
+---
+import { SITIO } from '@/data/sitio';
+import Seccion from '@/components/ui/Seccion.astro';
+import Boton from '@/components/ui/Boton.astro';
+import Panel from '@/components/ui/Panel.astro';
+import CajaLista from '@/components/ui/CajaLista.astro';
+
+const archivos = ['Semana 1 - presentacion.pdf', 'Semana 2 - variables.pptx', 'guia_ejercicios_v3.docx', 'Semana 4 - bucles.pdf'];
+const ruta = ['Empieza por Introducción', 'Sigue con Variables', 'Practica con un quiz', 'Llega a Bucles con la base lista'];
+---
+
+<Seccion>
+  <div class="mb-12 grid grid-cols-[1.2fr_1fr] items-center gap-10 max-[820px]:grid-cols-1">
+    <h2 class="gigante">Estudia sin<br />perder el hilo</h2>
+    <div>
+      <p class="mb-6 max-w-[44ch]">
+        <strong class="block text-texto">El material ya está en Moodle.</strong>
+        Kiñe muestra por dónde empezar, qué viene después y cuánto llevas.
+      </p>
+      <Boton href={SITIO.rutaDemo} variante="oscuro" grande>Agendar demo</Boton>
+    </div>
+  </div>
+  <Panel class="grid grid-cols-[1fr_auto_1fr] items-center gap-6 p-[clamp(16px,4vw,48px)] max-[820px]:grid-cols-1">
+    <CajaLista titulo="Hoy: una lista de archivos" puntos={archivos} />
+    <span class="text-[32px] text-acento max-[820px]:rotate-90 max-[820px]:justify-self-center" aria-hidden="true">→</span>
+    <CajaLista titulo="Con Kiñe: una ruta" puntos={ruta} ruta />
+  </Panel>
+</Seccion>
