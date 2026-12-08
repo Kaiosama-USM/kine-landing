@@ -1,0 +1,11 @@
+# Desarrollo con recarga en caliente. El de despliegue es `Dockerfile`.
+FROM node:22-alpine
+WORKDIR /app
+ENV ASTRO_TELEMETRY_DISABLED=1
+
+COPY package.json package-lock.json ./
+RUN npm ci
+COPY . .
+
+EXPOSE 4323
+CMD ["./node_modules/.bin/astro", "dev", "--host", "0.0.0.0", "--force"]
