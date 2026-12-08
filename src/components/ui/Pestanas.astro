@@ -9,13 +9,13 @@ interface Props {
 const { etiqueta, opciones } = Astro.props;
 ---
 
-<div class="mb-8 flex flex-wrap justify-center gap-2.5" role="tablist" aria-label={etiqueta} data-pestanas>
+<div class="mb-8 flex flex-wrap justify-center gap-2.5 max-[600px]:mb-4 max-[600px]:gap-1.5" role="tablist" aria-label={etiqueta} data-pestanas>
   {opciones.map(({ id, nombre }, i) => (
     <button
       type="button"
       role="tab"
       id={`tab-${id}`}
-      class="rounded-full border border-linea px-6 py-[11px] text-[15px] text-texto aria-selected:border-marca aria-selected:bg-marca aria-selected:text-white"
+      class="rounded-full border border-linea px-6 py-[11px] text-[15px] text-texto max-[600px]:px-3.5 max-[600px]:py-2 max-[600px]:text-sm max-[360px]:px-2 aria-selected:border-marca aria-selected:bg-marca aria-selected:text-white"
       aria-controls={`panel-${id}`}
       aria-selected={i === 0 ? 'true' : 'false'}
       tabindex={i === 0 ? 0 : -1}

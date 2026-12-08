@@ -18,20 +18,21 @@ import { ROLES } from '@/data/roles';
   <Panel class="grid overflow-hidden">
     {ROLES.map((rol, i) => (
       <div
-        class="group/rol col-start-1 row-start-1 grid grid-cols-[minmax(0,1fr)_minmax(0,2fr)] items-center gap-10 p-[clamp(20px,4vw,48px)] transition-[opacity,visibility] duration-300 not-data-lado:delay-150 data-lado:invisible data-lado:opacity-0 max-[860px]:grid-cols-1"
+        class="group/rol col-start-1 row-start-1 grid grid-cols-[minmax(0,1fr)_minmax(0,2fr)] items-center gap-10 p-[clamp(20px,4vw,48px)] max-[860px]:content-start max-[860px]:gap-5 transition-[opacity,visibility] duration-300 not-data-lado:delay-150 data-lado:invisible data-lado:opacity-0 max-[860px]:grid-cols-1"
         role="tabpanel"
         id={`panel-${rol.id}`}
         aria-labelledby={`tab-${rol.id}`}
         data-lado={i === 0 ? undefined : 'despues'}
       >
         <div>
-          <h3 class="mb-5 text-[28px]">{rol.titulo}</h3>
+          <h3 class="mb-5 text-[28px] max-[600px]:mb-3 max-[600px]:text-[22px]">{rol.titulo}</h3>
           <ul>
-            {rol.puntos.map((punto) => <li class="border-t border-linea py-[11px] text-[15px] text-texto">{punto}</li>)}
+            {rol.puntos.map((punto) => <li class="border-t border-linea py-[11px] text-[15px] text-texto max-[600px]:py-[7px] max-[600px]:text-sm">{punto}</li>)}
           </ul>
         </div>
         <div class="transition-[translate,scale] duration-500 ease-out group-not-data-lado/rol:delay-150 group-data-lado/rol:scale-95 group-data-[lado=antes]/rol:-translate-x-12 group-data-[lado=despues]/rol:translate-x-12">
-          <Captura nombre={rol.captura} />
+          {/* En teléfono la captura vertical se achica según el alto de la pantalla, sin recortarse. */}
+          <Captura nombre={rol.captura} class="max-[900px]:max-w-[min(100%,max(220px,calc(52svh*9/16)))]!" />
         </div>
       </div>
     ))}
