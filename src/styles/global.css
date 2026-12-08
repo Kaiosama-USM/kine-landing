@@ -1,1 +1,112 @@
 @import "tailwindcss";
+@import "@fontsource-variable/inter";
+@import "./tokens.css";
+
+/* Expone los tokens como utilidades: bg-superficie, text-tenue, border-linea... */
+@theme inline {
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+  --color-fondo: var(--fondo);
+  --color-superficie: var(--superficie);
+  --color-elevado: var(--elevado);
+  --color-texto: var(--texto);
+  --color-tenue: var(--tenue);
+  --color-linea: var(--linea);
+  --color-acento: var(--acento);
+  --color-acento-fuerte: var(--acento-fuerte);
+  --color-marca: var(--marca);
+  --color-marca-hover: var(--marca-hover);
+  --color-tinta: var(--tinta);
+  --color-noche: var(--noche);
+  --color-completado: var(--completado);
+  --color-en-curso: var(--en-curso);
+  --color-pendiente: var(--pendiente);
+  --color-lila: var(--lila);
+  --color-menta: var(--menta);
+  --color-ambar: var(--ambar);
+  --color-celeste: var(--celeste);
+  --color-lila-suave: var(--lila-suave);
+  --color-menta-suave: var(--menta-suave);
+  --color-ambar-suave: var(--ambar-suave);
+  --color-celeste-suave: var(--celeste-suave);
+  --shadow-flotante: var(--sombra);
+  --animate-correr: correr 32s linear infinite;
+
+  @keyframes correr {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 72px;
+  }
+
+  body {
+    background: var(--fondo);
+    color: var(--tenue);
+    font-size: 17px;
+    line-height: 1.6;
+  }
+
+  h1,
+  h2,
+  h3 {
+    color: var(--texto);
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    line-height: 1.12;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--acento);
+    outline-offset: 3px;
+  }
+
+  button,
+  summary {
+    cursor: pointer;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      transition: none !important;
+      animation: none !important;
+    }
+  }
+}
+
+@layer components {
+  .contenedor {
+    width: min(100% - 40px, 1180px);
+    margin-inline: auto;
+  }
+
+  .gigante {
+    font-size: clamp(44px, 7.4vw, 104px);
+    line-height: 1.02;
+    letter-spacing: -0.045em;
+  }
+
+  .titular {
+    font-size: clamp(32px, 4.6vw, 56px);
+    letter-spacing: -0.035em;
+  }
+
+  .seccion {
+    padding-block: clamp(64px, 9vw, 128px);
+  }
+}

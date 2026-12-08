@@ -1,0 +1,32 @@
+---
+interface Props {
+  href?: string;
+  tipo?: 'button' | 'submit';
+  variante?: 'principal' | 'contorno' | 'oscuro';
+  grande?: boolean;
+  class?: string;
+}
+
+const { href, tipo = 'button', variante = 'principal', grande = false, class: clase } = Astro.props;
+const Etiqueta = href ? 'a' : 'button';
+
+const variantes = {
+  principal: 'border-transparent bg-marca text-white hover:bg-marca-hover',
+  contorno: 'border-acento text-texto hover:bg-superficie',
+  oscuro: 'border-transparent bg-texto text-fondo',
+};
+---
+
+<Etiqueta
+  class:list={[
+    'inline-flex items-center justify-center gap-2 rounded-full border whitespace-nowrap transition-[background-color] duration-200',
+    grande ? 'min-h-[54px] px-8 text-[17px]' : 'min-h-10 px-5 text-[15px]',
+    variantes[variante],
+    clase,
+  ]}
+  href={href}
+  type={href ? undefined : tipo}
+>
+  <slot />
+  <span aria-hidden="true">→</span>
+</Etiqueta>

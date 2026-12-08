@@ -1,0 +1,16 @@
+---
+// Las preguntas del mismo `grupo` se abren de a una.
+interface Props {
+  pregunta: string;
+  grupo: string;
+}
+
+const { pregunta, grupo } = Astro.props;
+---
+
+<details class="group border-t border-linea" name={grupo}>
+  <summary class="flex list-none justify-between gap-4 py-[18px] text-texto after:text-acento after:content-['+'] group-open:after:content-['−'] [&::-webkit-details-marker]:hidden">
+    {pregunta}
+  </summary>
+  <p class="max-w-[62ch] pb-[18px]"><slot /></p>
+</details>

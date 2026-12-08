@@ -1,0 +1,27 @@
+---
+// Caja con título y lista. Con `ruta`, los puntos son pasos ordenados y marcados.
+interface Props {
+  titulo: string;
+  puntos: string[];
+  ruta?: boolean;
+}
+
+const { titulo, puntos, ruta = false } = Astro.props;
+const Lista = ruta ? 'ol' : 'ul';
+---
+
+<div class="rounded-2xl bg-elevado p-6 shadow-flotante">
+  <h3 class="mb-3 text-[18px]">{titulo}</h3>
+  <Lista>
+    {puntos.map((punto) => (
+      <li
+        class:list={[
+          'border-t border-linea py-2.5 text-[15px]',
+          ruta && "text-texto before:mr-2.5 before:inline-block before:size-2.5 before:rounded-full before:bg-acento before:content-['']",
+        ]}
+      >
+        {punto}
+      </li>
+    ))}
+  </Lista>
+</div>

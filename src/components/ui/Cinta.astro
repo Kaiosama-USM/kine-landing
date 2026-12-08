@@ -1,0 +1,23 @@
+---
+// Texto gigante que se desplaza. Es decorativo: se oculta a los lectores de pantalla.
+interface Props {
+  frases: string[];
+}
+
+const { frases } = Astro.props;
+---
+
+<div class="overflow-hidden" aria-hidden="true">
+  <div class="flex w-max animate-correr text-[clamp(48px,8vw,104px)] font-medium tracking-[-0.04em] whitespace-nowrap text-texto">
+    {[0, 1].map(() => (
+      <div class="flex items-center">
+        {frases.map((frase) => (
+          <span class="flex items-center">
+            {frase}
+            <i class="mx-[0.4em] size-[0.55em] rounded-full bg-acento" />
+          </span>
+        ))}
+      </div>
+    ))}
+  </div>
+</div>

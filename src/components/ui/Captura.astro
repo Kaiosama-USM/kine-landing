@@ -1,0 +1,20 @@
+---
+import { CAPTURAS, type NombreCaptura } from '@/data/capturas';
+
+interface Props {
+  nombre: NombreCaptura;
+  class?: string;
+}
+
+const { nombre, class: clase } = Astro.props;
+---
+
+<img
+  class:list={['h-auto w-full rounded-[14px] border border-linea shadow-flotante', clase]}
+  src={`/img/capturas/${nombre}.webp`}
+  alt={`${CAPTURAS[nombre]}. Datos de ejemplo.`}
+  width="1440"
+  height="810"
+  loading="lazy"
+  decoding="async"
+/>

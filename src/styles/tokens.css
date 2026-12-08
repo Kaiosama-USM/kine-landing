@@ -1,0 +1,53 @@
+/* Colores de Coworkers.cl sobre un fondo blanco. El claro es el predeterminado.
+   Todo color del sitio se define aquí; los componentes no usan valores sueltos. */
+:root {
+  color-scheme: light;
+
+  /* Cambian con el tema */
+  --fondo: #ffffff;
+  --superficie: #f4f4f7;
+  --elevado: #ffffff;
+  --texto: #12141e;
+  --tenue: #4d4f63;
+  --linea: #e3e3ea;
+  --acento: #522f9d;
+  --acento-fuerte: #6a45bb;
+  --sombra: 0 24px 70px -30px rgb(18 20 30 / 30%);
+
+  /* Fijos en los dos temas */
+  --marca: #522f9d;
+  --marca-hover: #6a45bb;
+  --tinta: #12141e;
+  --noche: #0b0c13;
+  --completado: #00875a;
+  --en-curso: #fdab3d;
+  --pendiente: #6b6d80;
+  --lila: #b9aeee;
+  --menta: #9fd8c4;
+  --ambar: #ffd08a;
+  --celeste: #a9cdf5;
+  --lila-suave: #dcd6f6;
+  --menta-suave: #c5ead9;
+  --ambar-suave: #ffe0b0;
+  --celeste-suave: #cbe0fa;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --fondo: #12141e;
+  --superficie: #1b1d2c;
+  --elevado: #222438;
+  --texto: #e9e9ed;
+  --tenue: #b3b3c2;
+  --linea: #34364a;
+  --acento: #8f84d3;
+  --acento-fuerte: #b0a7e6;
+  --sombra: 0 24px 70px -30px rgb(0 0 0 / 70%);
+}
+
+/* Secciones oscuras en cualquier tema */
+.banda-oscura {
+  --elevado: #1b1d2c;
+  --texto: #f4f4f7;
+  --tenue: #c4c4d1;
+}

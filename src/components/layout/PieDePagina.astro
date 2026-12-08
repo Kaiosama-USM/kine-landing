@@ -1,0 +1,21 @@
+---
+import Marca from '@/components/marca/Marca.astro';
+import { PIE } from '@/data/sitio';
+---
+
+<footer class="contenedor grid grid-cols-[1.4fr_repeat(3,1fr)] gap-8 border-t border-linea py-14 text-[15px] max-[760px]:grid-cols-2">
+  <div>
+    <Marca />
+    <p class="mt-3">Kiñe by Coworkers.cl<br />Concepción, Chile</p>
+  </div>
+  {PIE.map(({ titulo, enlaces }) => (
+    <div>
+      <h2 class="mb-3 text-[15px] font-semibold">{titulo}</h2>
+      <ul>
+        {enlaces.map(({ texto, href }) => (
+          <li class="py-[5px]"><a class="hover:text-acento" href={href}>{texto}</a></li>
+        ))}
+      </ul>
+    </div>
+  ))}
+</footer>

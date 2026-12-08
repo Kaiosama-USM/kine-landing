@@ -1,0 +1,12 @@
+---
+interface Props {
+  trazo: string;
+  class?: string;
+}
+
+const { trazo, class: clase } = Astro.props;
+---
+
+<svg class={clase} viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+  <path d={trazo} fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

@@ -1,0 +1,13 @@
+---
+// Título centrado; el contenido, si hay, se muestra como bajada.
+interface Props {
+  titulo: string;
+}
+
+const { titulo } = Astro.props;
+---
+
+<div class="mx-auto mb-12 max-w-[720px] text-center">
+  <h2 class="titular">{titulo}</h2>
+  {Astro.slots.has('default') && <p class="mt-4 text-[19px]"><slot /></p>}
+</div>

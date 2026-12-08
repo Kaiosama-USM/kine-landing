@@ -17,6 +17,46 @@ docker compose down -v
 docker compose up -d --build
 ```
 
+Antes de dar un cambio por terminado:
+
+```bash
+docker compose exec web npm run check
+docker compose exec web npm run build
+```
+
+## Estructura
+
+| Carpeta | Contenido |
+|---|---|
+| `src/pages` | Rutas. Solo componen el layout y las secciones. |
+| `src/layouts` | Documento HTML común. |
+| `src/components/secciones` | Un archivo por sección de la landing. |
+| `src/components/ui` | Piezas reutilizables (botón, tarjeta, rejilla, pestañas...). |
+| `src/components/demo` | La ventana de producto de la portada. |
+| `src/components/layout`, `marca` | Cabecera, pie y logotipo. |
+| `src/data` | Textos y listas, con sus tipos. |
+| `src/scripts` | Comportamiento en el navegador, en TypeScript. |
+| `src/styles` | Tokens de color y estilos base. |
+
+## Convenciones
+
+- **Reutilizar antes de crear.** Revisa `components/ui`; si algo se repite, extráelo ahí.
+- **Contenido fuera del marcado.** Las listas y los textos repetidos van en `src/data`.
+- **Estilos con Tailwind.** Los colores salen de los tokens de `styles/tokens.css`
+  (`bg-superficie`, `text-tenue`, `border-linea`). No se escriben colores sueltos en componentes,
+  salvo blanco.
+- **Props tipadas** en cada componente y variantes cerradas en vez de clases sueltas desde fuera.
+- **Scripts por atributo `data-*`**, preparados para más de una instancia en la página.
+- **Importaciones con el alias `@/`**.
+- **Accesibilidad:** HTML semántico, uso con teclado, foco visible y `prefers-reduced-motion`.
+- Cada cambio visual se revisa en escritorio, móvil y tema oscuro.
+
+## Capturas
+
+Las imágenes de `public/img/capturas/` son pantallas reales del frontend de Kiñe en modo claro,
+sacadas contra su API falsa (datos de ejemplo), a 1440 × 810. La lista y sus textos alternativos
+están en `src/data/capturas.ts`.
+
 ## Producción
 
 ```bash
@@ -27,4 +67,5 @@ nginx sirve el sitio en <http://localhost:8080>.
 
 ## Licencia
 
-[MIT](LICENSE)
+[MIT](LICENSE) para el código. La marca Kiñe, la marca Coworkers.cl
+y las capturas de `public/img/capturas/` no se licencian bajo MIT: todos sus derechos quedan reservados.

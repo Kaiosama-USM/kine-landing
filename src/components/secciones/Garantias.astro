@@ -1,0 +1,19 @@
+---
+import Seccion from '@/components/ui/Seccion.astro';
+import Rejilla from '@/components/ui/Rejilla.astro';
+import Icono from '@/components/ui/Icono.astro';
+import { GARANTIAS } from '@/data/garantias';
+---
+
+<Seccion id="garantias">
+  <h2 class="gigante">Control<br />del curso</h2>
+  <Rejilla como="ul" tipo="caracteristicas" class="mt-16">
+    {GARANTIAS.map(({ titulo, texto, trazo }) => (
+      <li>
+        <Icono trazo={trazo} class="mb-3.5 text-acento-fuerte" />
+        <h3 class="mb-2 text-[17px] font-semibold">{titulo}</h3>
+        <p>{texto}</p>
+      </li>
+    ))}
+  </Rejilla>
+</Seccion>

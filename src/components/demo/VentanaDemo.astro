@@ -1,0 +1,22 @@
+---
+import TablaTemas from './TablaTemas.astro';
+import ChatTutor from './ChatTutor.astro';
+---
+
+<div
+  class="grid h-full grid-cols-[60px_minmax(0,1fr)_270px] overflow-hidden rounded-2xl border border-linea bg-elevado text-left shadow-flotante max-[920px]:grid-cols-1"
+  data-demo
+>
+  <aside class="grid content-start justify-items-center gap-3.5 border-r border-linea pt-5 max-[920px]:hidden" aria-hidden="true">
+    {[true, false, false, false].map((activo) => (
+      <span class:list={['size-[26px] rounded-lg', activo ? 'bg-acento' : 'bg-superficie']} />
+    ))}
+  </aside>
+  <TablaTemas />
+  <ChatTutor />
+</div>
+
+<script>
+  import { iniciarDemo } from '@/scripts/demo';
+  iniciarDemo();
+</script>

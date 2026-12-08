@@ -1,0 +1,17 @@
+---
+import { CHAT } from '@/data/demo';
+---
+
+<div class="flex flex-col gap-2.5 border-l border-linea p-5 text-sm/[1.6] max-[920px]:border-t max-[920px]:border-l-0">
+  <p class="font-semibold text-texto">Tutor de Kiñe</p>
+  {CHAT.map(({ propio, texto }) => (
+    <p
+      class:list={[
+        'rounded-xl px-3.5 py-2.5 text-texto',
+        propio ? 'self-end bg-[color-mix(in_srgb,var(--acento)_18%,var(--elevado))]' : 'self-start bg-superficie',
+      ]}
+    >
+      {texto}
+    </p>
+  ))}
+</div>

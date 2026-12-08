@@ -1,0 +1,20 @@
+---
+// Rejillas del sitio. Los puntos de quiebre viven aquí y no en cada sección.
+interface Props {
+  como?: 'div' | 'ul' | 'ol';
+  tipo: 'tarjetas' | 'caracteristicas' | 'etapas';
+  class?: string;
+}
+
+const { como: Etiqueta = 'div', tipo, class: clase } = Astro.props;
+
+const tipos = {
+  tarjetas: 'grid-cols-4 gap-4 max-[1000px]:grid-cols-2 max-[600px]:grid-cols-1',
+  caracteristicas: 'grid-cols-3 gap-x-16 gap-y-14 max-[900px]:grid-cols-2 max-[900px]:gap-10 max-[600px]:grid-cols-1',
+  etapas: 'grid-cols-3 gap-4 max-[760px]:grid-cols-1',
+};
+---
+
+<Etiqueta class:list={['grid', tipos[tipo], clase]}>
+  <slot />
+</Etiqueta>

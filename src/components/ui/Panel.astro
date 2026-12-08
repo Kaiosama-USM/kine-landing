@@ -1,0 +1,12 @@
+---
+// Fondo gris redondeado que agrupa una muestra del producto.
+import type { HTMLAttributes } from 'astro/types';
+
+type Props = HTMLAttributes<'div'>;
+
+const { class: clase, ...atributos } = Astro.props;
+---
+
+<div class:list={['rounded-[28px] bg-superficie', clase]} {...atributos}>
+  <slot />
+</div>
