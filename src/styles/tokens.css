@@ -14,7 +14,9 @@
   --acento-fuerte: #6a45bb;
   --sombra: 0 24px 70px -30px rgb(18 20 30 / 30%);
 
-  /* Fijos en los dos temas */
+  --sobre-suave: #12141e;
+
+  /* Colores de marca y de las secciones oscuras */
   --marca: #522f9d;
   --marca-hover: #6a45bb;
   --tinta: #12141e;
@@ -31,15 +33,27 @@
 
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --fondo: #12141e;
-  --superficie: #1b1d2c;
-  --elevado: #222438;
-  --texto: #e9e9ed;
-  --tenue: #b3b3c2;
-  --linea: #34364a;
-  --acento: #8f84d3;
-  --acento-fuerte: #b0a7e6;
-  --sombra: 0 24px 70px -30px rgb(0 0 0 / 70%);
+  --fondo: #0f101a;
+  --superficie: #181a29;
+  --elevado: #212338;
+  --texto: #ececf3;
+  --tenue: #b4b5c8;
+  --linea: #2f3149;
+  --acento: #a99cf0;
+  --acento-fuerte: #c6bdf7;
+  --sombra: 0 24px 70px -30px rgb(0 0 0 / 80%);
+
+  /* El morado de marca se aclara para destacar sobre el fondo oscuro */
+  --marca: #6c4bd0;
+  --marca-hover: #7a5bdc;
+  /* La banda oscura se separa del fondo siendo algo más clara */
+  --noche: #161728;
+  /* Pasteles suaves en versión profunda, con texto claro */
+  --sobre-suave: #ececf3;
+  --lila-suave: #2f2955;
+  --menta-suave: #173a33;
+  --ambar-suave: #44321a;
+  --celeste-suave: #1a3254;
 }
 
 /* Secciones oscuras en cualquier tema */
@@ -47,4 +61,8 @@
   --elevado: #1b1d2c;
   --texto: #f4f4f7;
   --tenue: #c4c4d1;
+}
+
+:root[data-theme="dark"] .banda-oscura {
+  --elevado: #212338;
 }

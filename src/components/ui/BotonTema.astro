@@ -1,12 +1,24 @@
+<!-- Muestra la luna en claro y el sol en oscuro: el tema al que se puede cambiar. -->
 <button
   type="button"
   class="grid size-10 place-items-center rounded-[10px] text-tenue hover:bg-linea hover:text-texto"
   data-boton-tema
   aria-label="Cambiar entre tema claro y oscuro"
 >
-  <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
-    <circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.8"></circle>
-    <path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"></path>
+  <svg
+    class="col-start-1 row-start-1 transition-[rotate,scale,opacity] duration-500 dark:scale-50 dark:-rotate-90 dark:opacity-0"
+    viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"
+    fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"
+  >
+    <path d="M20 14.5A8.5 8.5 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"></path>
+  </svg>
+  <svg
+    class="col-start-1 row-start-1 scale-50 rotate-90 opacity-0 transition-[rotate,scale,opacity] duration-500 dark:scale-100 dark:rotate-0 dark:opacity-100"
+    viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"
+    fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+  >
+    <circle cx="12" cy="12" r="4.500"></circle>
+    <path d="M12 2.500v2M12 19.500v2M2.500 12h2M19.500 12h2M5.300 5.300l1.400 1.400M17.300 17.300l1.400 1.400M5.300 18.700l1.400-1.400M17.300 6.700l1.400-1.400"></path>
   </svg>
 </button>
 

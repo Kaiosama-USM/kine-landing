@@ -22,7 +22,7 @@ const fondos: Record<ColorTarjeta, string> = {
 ---
 
 <article class="flex flex-col gap-2.5 rounded-[20px] bg-elevado px-4 pt-4 pb-6 text-[15px] text-tenue">
-  <div class:list={['mb-2 grid h-[150px] place-items-center rounded-xl text-tinta', fondos[color]]}>
+  <div class:list={['mb-2 grid h-[150px] place-items-center rounded-xl', color.endsWith('-suave') ? 'text-sobre-suave' : 'text-tinta', fondos[color]]}>
     <slot name="muestra" />
   </div>
   <h3 class="px-2 text-[20px]">{titulo}</h3>

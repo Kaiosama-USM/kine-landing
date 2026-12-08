@@ -2,6 +2,9 @@
 @import "@fontsource-variable/inter";
 @import "./tokens.css";
 
+/* "dark:" sigue el tema elegido en la página, no el del sistema. */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
 /* Expone los tokens como utilidades: bg-superficie, text-tenue, border-linea... */
 @theme inline {
   --font-sans: "Inter Variable", system-ui, sans-serif;
@@ -16,6 +19,7 @@
   --color-marca: var(--marca);
   --color-marca-hover: var(--marca-hover);
   --color-tinta: var(--tinta);
+  --color-sobre-suave: var(--sobre-suave);
   --color-noche: var(--noche);
   --color-lila: var(--lila);
   --color-menta: var(--menta);
@@ -65,6 +69,13 @@
   :focus-visible {
     outline: 2px solid var(--acento);
     outline-offset: 3px;
+  }
+
+  /* El cambio de tema se anima desde scripts/tema.ts: sin el fundido por defecto. */
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation: none;
+    mix-blend-mode: normal;
   }
 
   button,
