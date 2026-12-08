@@ -1,16 +1,23 @@
 ---
 // Las preguntas del mismo `grupo` se abren de a una.
+// La apertura se anima en styles/global.css (.pregunta).
 interface Props {
   pregunta: string;
   grupo: string;
+  abierta?: boolean;
 }
 
-const { pregunta, grupo } = Astro.props;
+const { pregunta, grupo, abierta = false } = Astro.props;
 ---
 
-<details class="group border-t border-linea" name={grupo}>
-  <summary class="flex list-none justify-between gap-4 py-[18px] text-texto after:text-acento after:content-['+'] group-open:after:content-['−'] [&::-webkit-details-marker]:hidden">
+<details class="pregunta group border-b border-linea" name={grupo} open={abierta}>
+  <summary class="flex list-none items-center justify-between gap-6 py-6 text-[clamp(18px,2vw,21px)] leading-snug font-medium text-texto transition-colors hover:text-acento [&::-webkit-details-marker]:hidden">
     {pregunta}
+    <span class="grid size-9 shrink-0 place-items-center rounded-full border border-linea text-acento transition-[rotate,background-color,border-color,color] duration-300 group-open:rotate-45 group-open:border-marca group-open:bg-marca group-open:text-white" aria-hidden="true">
+      <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+        <path d="M8 2v12M2 8h12"></path>
+      </svg>
+    </span>
   </summary>
-  <p class="max-w-[62ch] pb-[18px]"><slot /></p>
+  <p class="max-w-[58ch] pr-[60px] pb-6 max-[600px]:pr-0"><slot /></p>
 </details>

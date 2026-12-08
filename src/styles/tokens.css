@@ -19,12 +19,8 @@
   /* Colores de marca y de las secciones oscuras */
   --marca: #522f9d;
   --marca-hover: #6a45bb;
-  --tinta: #12141e;
   --noche: #0b0c13;
   --lila: #b9aeee;
-  --menta: #9fd8c4;
-  --ambar: #ffd08a;
-  --celeste: #a9cdf5;
   --lila-suave: #dcd6f6;
   --menta-suave: #c5ead9;
   --ambar-suave: #ffe0b0;
@@ -58,11 +54,6 @@
 
 /* Secciones oscuras en cualquier tema */
 .banda-oscura {
-  --elevado: #1b1d2c;
   --texto: #f4f4f7;
   --tenue: #c4c4d1;
-}
-
-:root[data-theme="dark"] .banda-oscura {
-  --elevado: #212338;
 }

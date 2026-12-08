@@ -18,13 +18,9 @@
   --color-acento-fuerte: var(--acento-fuerte);
   --color-marca: var(--marca);
   --color-marca-hover: var(--marca-hover);
-  --color-tinta: var(--tinta);
   --color-sobre-suave: var(--sobre-suave);
   --color-noche: var(--noche);
   --color-lila: var(--lila);
-  --color-menta: var(--menta);
-  --color-ambar: var(--ambar);
-  --color-celeste: var(--celeste);
   --color-lila-suave: var(--lila-suave);
   --color-menta-suave: var(--menta-suave);
   --color-ambar-suave: var(--ambar-suave);
@@ -98,6 +94,29 @@
 }
 
 @layer components {
+  /* La respuesta se despliega suavemente donde el navegador lo permite. */
+  .pregunta {
+    interpolate-size: allow-keywords;
+  }
+
+  .pregunta::details-content {
+    height: 0;
+    overflow: clip;
+    transition:
+      height 0.3s ease,
+      content-visibility 0.3s allow-discrete;
+  }
+
+  .pregunta[open]::details-content {
+    height: auto;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .pregunta::details-content {
+      transition: none;
+    }
+  }
+
   .contenedor {
     width: min(100% - 40px, 1180px);
     margin-inline: auto;

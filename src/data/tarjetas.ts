@@ -1,5 +1,4 @@
 export type ColorTarjeta =
-  | 'lila' | 'menta' | 'ambar' | 'celeste'
   | 'lila-suave' | 'menta-suave' | 'ambar-suave' | 'celeste-suave';
 
 interface DatosTarjeta {
@@ -8,13 +7,6 @@ interface DatosTarjeta {
   titulo: string;
   texto: string;
 }
-
-export const PASOS: DatosTarjeta[] = [
-  { color: 'lila', muestra: 'Moodle', titulo: 'Se conecta a Moodle', texto: 'Un plugin sincroniza cursos, matrículas y material. Los archivos se quedan en Moodle.' },
-  { color: 'menta', muestra: 'Resumen + cita', titulo: 'Prepara el contenido', texto: 'La IA propone resúmenes y quizzes. Cada resumen cita la fuente de donde salió.' },
-  { color: 'ambar', muestra: 'Borrador', titulo: 'El profesor decide', texto: 'Ordena el mapa y edita los quizzes. Los estudiantes no ven los borradores.' },
-  { color: 'celeste', muestra: 'En curso', titulo: 'El estudiante avanza', texto: 'Recorre el mapa, practica, pide pistas al tutor y ve su progreso.' },
-];
 
 export const MOTIVACION: DatosTarjeta[] = [
   { color: 'lila-suave', muestra: '250 XP', titulo: 'Experiencia y niveles', texto: 'Cada avance suma puntos y se ve dentro del curso.' },

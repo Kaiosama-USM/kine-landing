@@ -1,19 +1,11 @@
 ---
-import Rejilla from '@/components/ui/Rejilla.astro';
-import Tarjeta from '@/components/ui/Tarjeta.astro';
-import { PASOS } from '@/data/tarjetas';
+import Ruta from '@/components/ui/Ruta.astro';
+import { PASOS } from '@/data/pasos';
 ---
 
-<section class="banda-oscura seccion bg-noche text-center" id="como-se-conecta">
+<section class="banda-oscura seccion bg-noche text-center text-tenue" id="como-se-conecta">
   <div class="contenedor">
     <h2 class="titular">De tu curso a una ruta,<br />en cuatro pasos</h2>
-    <Rejilla tipo="tarjetas" class="mt-14 text-left">
-      {PASOS.map((paso, i) => (
-        <Tarjeta color={paso.color} titulo={`${i + 1}. ${paso.titulo}`}>
-          <span slot="muestra" class="rounded-full bg-white px-[18px] py-2 text-[15px] font-semibold">{paso.muestra}</span>
-          {paso.texto}
-        </Tarjeta>
-      ))}
-    </Rejilla>
+    <Ruta pasos={PASOS} class="mt-16" />
   </div>
 </section>

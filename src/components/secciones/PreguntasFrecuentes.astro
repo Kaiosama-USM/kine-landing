@@ -1,13 +1,21 @@
 ---
 import Seccion from '@/components/ui/Seccion.astro';
-import TituloSeccion from '@/components/ui/TituloSeccion.astro';
 import Pregunta from '@/components/ui/Pregunta.astro';
 import { PREGUNTAS } from '@/data/preguntas';
+import { SITIO } from '@/data/sitio';
 ---
 
-<Seccion id="preguntas" class="max-w-[820px]">
-  <TituloSeccion titulo="Preguntas frecuentes" />
-  {PREGUNTAS.map(({ pregunta, respuesta }) => (
-    <Pregunta grupo="preguntas" pregunta={pregunta}>{respuesta}</Pregunta>
-  ))}
+<Seccion id="preguntas" class="grid grid-cols-[2fr_3fr] items-start gap-x-20 gap-y-10 max-[860px]:grid-cols-1">
+  <div class="sticky top-[108px] max-[860px]:static">
+    <h2 class="titular">Preguntas frecuentes</h2>
+    <p class="mt-5">
+      ¿Te queda otra duda? Escríbenos a{' '}
+      <a class="text-acento underline underline-offset-4 hover:text-acento-fuerte" href={`mailto:${SITIO.correo}`}>{SITIO.correo}</a>
+    </p>
+  </div>
+  <div class="border-t border-linea">
+    {PREGUNTAS.map(({ pregunta, respuesta }, i) => (
+      <Pregunta grupo="preguntas" pregunta={pregunta} abierta={i === 0}>{respuesta}</Pregunta>
+    ))}
+  </div>
 </Seccion>
