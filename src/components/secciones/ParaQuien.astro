@@ -14,21 +14,26 @@ import { ROLES } from '@/data/roles';
 
   <Pestanas etiqueta="Rol" opciones={ROLES} />
 
-  {ROLES.map((rol, i) => (
-    <Panel
-      class="grid grid-cols-[minmax(0,1fr)_minmax(0,2fr)] items-center gap-10 p-[clamp(20px,4vw,48px)] max-[860px]:grid-cols-1"
-      role="tabpanel"
-      id={`panel-${rol.id}`}
-      aria-labelledby={`tab-${rol.id}`}
-      hidden={i !== 0}
-    >
-      <div>
-        <h3 class="mb-5 text-[28px]">{rol.titulo}</h3>
-        <ul>
-          {rol.puntos.map((punto) => <li class="border-t border-linea py-[11px] text-[15px] text-texto">{punto}</li>)}
-        </ul>
+  {/* Los paneles comparten celda: el fondo queda quieto y el contenido se funde. */}
+  <Panel class="grid overflow-hidden">
+    {ROLES.map((rol, i) => (
+      <div
+        class="group/rol col-start-1 row-start-1 grid grid-cols-[minmax(0,1fr)_minmax(0,2fr)] items-center gap-10 p-[clamp(20px,4vw,48px)] transition-[opacity,visibility] duration-300 not-data-lado:delay-150 data-lado:invisible data-lado:opacity-0 max-[860px]:grid-cols-1"
+        role="tabpanel"
+        id={`panel-${rol.id}`}
+        aria-labelledby={`tab-${rol.id}`}
+        data-lado={i === 0 ? undefined : 'despues'}
+      >
+        <div>
+          <h3 class="mb-5 text-[28px]">{rol.titulo}</h3>
+          <ul>
+            {rol.puntos.map((punto) => <li class="border-t border-linea py-[11px] text-[15px] text-texto">{punto}</li>)}
+          </ul>
+        </div>
+        <div class="transition-[translate,scale] duration-500 ease-out group-not-data-lado/rol:delay-150 group-data-lado/rol:scale-95 group-data-[lado=antes]/rol:-translate-x-12 group-data-[lado=despues]/rol:translate-x-12">
+          <Captura nombre={rol.captura} />
+        </div>
       </div>
-      <Captura nombre={rol.captura} />
-    </Panel>
-  ))}
+    ))}
+  </Panel>
 </Seccion>

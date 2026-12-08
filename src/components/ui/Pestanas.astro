@@ -1,5 +1,6 @@
 ---
 // Cada opción controla el elemento con id `panel-{id}`, que dibuja quien usa el componente.
+// Los paneles inactivos llevan `data-lado` y deben quedar invisibles.
 interface Props {
   etiqueta: string;
   opciones: { id: string; nombre: string }[];
