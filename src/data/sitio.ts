@@ -2,6 +2,7 @@ export const SITIO = {
   correo: 'hola@coworkers.cl',
   web: 'https://coworkers.cl',
   claveTema: 'kine-tema',
+  rutaDemo: '/contacto',
 };
 
 export interface Enlace {
@@ -26,7 +27,7 @@ export const PIE: { titulo: string; enlaces: Enlace[] }[] = [
     titulo: 'Ayuda',
     enlaces: [
       { texto: 'Preguntas frecuentes', href: '#preguntas' },
-      { texto: 'Agendar demo', href: '#contacto' },
+      { texto: 'Agendar demo', href: SITIO.rutaDemo },
     ],
   },
   {

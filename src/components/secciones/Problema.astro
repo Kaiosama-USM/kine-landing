@@ -1,4 +1,5 @@
 ---
+import { SITIO } from '@/data/sitio';
 import Seccion from '@/components/ui/Seccion.astro';
 import Boton from '@/components/ui/Boton.astro';
 import Panel from '@/components/ui/Panel.astro';
@@ -16,7 +17,7 @@ const ruta = ['Empieza por Introducción', 'Sigue con Variables', 'Practica con 
         <strong class="block text-texto">El material ya está en Moodle.</strong>
         Kiñe muestra por dónde empezar, qué viene después y cuánto llevas.
       </p>
-      <Boton href="#contacto" variante="oscuro" grande>Agendar demo</Boton>
+      <Boton href={SITIO.rutaDemo} variante="oscuro" grande>Agendar demo</Boton>
     </div>
   </div>
   <Panel class="grid grid-cols-[1fr_auto_1fr] items-center gap-6 p-[clamp(16px,4vw,48px)] max-[820px]:grid-cols-1">

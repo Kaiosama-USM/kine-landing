@@ -31,8 +31,9 @@ docker compose exec web npm run build
 | `src/pages` | Rutas. Solo componen el layout y las secciones. |
 | `src/layouts` | Documento HTML común. |
 | `src/components/secciones` | Un archivo por sección de la landing. |
+| `src/components/formularios` | Formularios completos. El de la demo vive en `/contacto`. |
 | `src/components/ui` | Piezas reutilizables (botón, tarjeta, rejilla, pestañas...). |
-| `src/components/demo` | La ventana de producto de la portada. |
+| `src/components/portada` | El mosaico de pantallas de la portada. |
 | `src/components/layout`, `marca` | Cabecera, pie y logotipo. |
 | `src/data` | Textos y listas, con sus tipos. |
 | `src/scripts` | Comportamiento en el navegador, en TypeScript. |
@@ -54,8 +55,8 @@ docker compose exec web npm run build
 ## Capturas
 
 Las imágenes de `public/img/capturas/` son pantallas reales del frontend de Kiñe en modo claro,
-sacadas contra su API falsa (datos de ejemplo), a 1440 × 810. La lista y sus textos alternativos
-están en `src/data/capturas.ts`.
+sacadas contra su API falsa (datos de ejemplo). Cada pantalla tiene versión de escritorio (16:9)
+y de teléfono (9:16, en `movil/`). La lista y sus textos alternativos están en `src/data/capturas.ts`.
 
 ## Producción
 

@@ -1,20 +1,27 @@
 ---
-import { CAPTURAS, type NombreCaptura } from '@/data/capturas';
+import { CAPTURAS, MEDIA_MOVIL, type NombreCaptura } from '@/data/capturas';
 
 interface Props {
   nombre: NombreCaptura;
   class?: string;
+  /** Para la imagen que se ve al entrar: se descarga de inmediato. */
+  prioridad?: boolean;
 }
 
-const { nombre, class: clase } = Astro.props;
+const { nombre, class: clase, prioridad = false } = Astro.props;
 ---
 
-<img
-  class:list={['h-auto w-full rounded-[14px] border border-linea shadow-flotante', clase]}
-  src={`/img/capturas/${nombre}.webp`}
-  alt={`${CAPTURAS[nombre]}. Datos de ejemplo.`}
-  width="1440"
-  height="810"
-  loading="lazy"
-  decoding="async"
-/>
+<picture class="contents">
+  <!-- Oculto: sin esto ocuparía una celda en las rejillas. -->
+  <source class="hidden" media={MEDIA_MOVIL} srcset={`/img/capturas/movil/${nombre}.webp`} width="720" height="1280" />
+  <img
+    class:list={['h-auto w-full rounded-[14px] border border-linea shadow-flotante max-[900px]:mx-auto max-[900px]:max-w-[360px]', clase]}
+    src={`/img/capturas/${nombre}.webp`}
+    alt={`${CAPTURAS[nombre]}. Datos de ejemplo.`}
+    width="1440"
+    height="810"
+    loading={prioridad ? 'eager' : 'lazy'}
+    fetchpriority={prioridad ? 'high' : undefined}
+    decoding="async"
+  />
+</picture>

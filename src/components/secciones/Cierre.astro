@@ -1,0 +1,15 @@
+---
+import Boton from '@/components/ui/Boton.astro';
+import Cinta from '@/components/ui/Cinta.astro';
+import { SITIO } from '@/data/sitio';
+---
+
+<section class="seccion">
+  <Cinta frases={['Estudiantes', 'y profesores', 'en el mismo mapa']} />
+
+  <div class="contenedor mt-20 text-center">
+    <h2 class="titular">Veamos Kiñe con tus cursos</h2>
+    <p class="mt-3.5 mb-8">Cuéntanos de tu universidad y coordinamos una demostración.</p>
+    <Boton href={SITIO.rutaDemo} grande>Agendar demo</Boton>
+  </div>
+</section>

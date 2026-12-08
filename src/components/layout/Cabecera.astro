@@ -2,7 +2,7 @@
 import Marca from '@/components/marca/Marca.astro';
 import Boton from '@/components/ui/Boton.astro';
 import BotonTema from '@/components/ui/BotonTema.astro';
-import { NAVEGACION } from '@/data/sitio';
+import { NAVEGACION, SITIO } from '@/data/sitio';
 ---
 
 <header class="sticky top-0 z-10 bg-fondo shadow-[0_1px_0_var(--linea)]">
@@ -14,7 +14,7 @@ import { NAVEGACION } from '@/data/sitio';
     <div class="ml-auto flex items-center gap-2.5">
       <BotonTema />
       <Boton href="#como-se-conecta" variante="contorno" class="max-[1060px]:hidden">Ver cómo funciona</Boton>
-      <Boton href="#contacto">Agendar demo</Boton>
+      <Boton href={SITIO.rutaDemo}>Agendar demo</Boton>
     </div>
   </div>
 </header>
