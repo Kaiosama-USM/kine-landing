@@ -2,6 +2,7 @@ export const SITIO = {
   correo: 'hola@coworkers.cl',
   web: 'https://coworkers.cl',
   claveTema: 'kine-tema',
+  clavePresentacion: 'kine-presentacion',
   rutaDemo: '/contacto',
 };
 

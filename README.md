@@ -33,7 +33,7 @@ docker compose exec web npm run build
 | `src/components/secciones` | Un archivo por sección de la landing. |
 | `src/components/formularios` | Formularios completos. El de la demo vive en `/contacto`. |
 | `src/components/ui` | Piezas reutilizables (botón, tarjeta, rejilla, pestañas...). |
-| `src/components/portada` | El mosaico de pantallas de la portada. |
+| `src/components/portada` | La pantalla de presentación y el mosaico de pantallas. |
 | `src/components/layout`, `marca` | Cabecera, pie y logotipo. |
 | `src/data` | Textos y listas, con sus tipos. |
 | `src/scripts` | Comportamiento en el navegador, en TypeScript. |

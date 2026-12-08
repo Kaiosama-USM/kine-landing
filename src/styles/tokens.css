@@ -16,6 +16,13 @@
 
   --sobre-suave: #12141e;
 
+  /* Pantalla de presentación */
+  --presentacion-fondo: linear-gradient(105deg, #ffffff 40%, #f4f4f7);
+  --presentacion-marca: #522f9d;
+  --presentacion-texto: #12141e;
+  --presentacion-brillo: rgb(185 174 238 / 35%);
+  --presentacion-puntos: rgb(82 47 157 / 18%);
+
   /* Colores de marca y de las secciones oscuras */
   --marca: #522f9d;
   --marca-hover: #6a45bb;
@@ -38,6 +45,12 @@
   --acento: #a99cf0;
   --acento-fuerte: #c6bdf7;
   --sombra: 0 24px 70px -30px rgb(0 0 0 / 80%);
+
+  --presentacion-fondo: linear-gradient(105deg, #6a45bb, #522f9d 40%, #17142b);
+  --presentacion-marca: #ffffff;
+  --presentacion-texto: #ffffff;
+  --presentacion-brillo: rgb(255 255 255 / 16%);
+  --presentacion-puntos: rgb(255 255 255 / 22%);
 
   /* El morado de marca se aclara para destacar sobre el fondo oscuro */
   --marca: #6c4bd0;

@@ -1,0 +1,203 @@
+---
+// Pantalla de bienvenida: aparece una vez por sesión y se levanta sola.
+// No se muestra con animaciones reducidas, al entrar a un ancla ni sin JavaScript.
+import { SITIO } from '@/data/sitio';
+---
+
+<div class="presentacion" data-presentacion aria-hidden="true">
+  <span class="brillo brillo-a"></span>
+  <span class="brillo brillo-b"></span>
+  <span class="puntos"></span>
+  <div class="centro">
+    <svg viewBox="0 0 28 28" width="84" height="84" fill="none" stroke="currentColor" stroke-width="2.4">
+      <path class="ruta" pathLength="1" d="M7 21C7 12 21 18 21 11"></path>
+      <circle class="nodo origen" cx="7" cy="21" r="5" fill="currentColor" stroke="none"></circle>
+      <circle class="nodo destino" cx="21" cy="7" r="4"></circle>
+    </svg>
+    <p class="nombre">Kiñe <span>by Coworkers.cl</span></p>
+    <p class="lema">Un mapa para aprender</p>
+  </div>
+</div>
+
+<!-- Corre antes del primer pintado, justo después de la pantalla. -->
+<script is:inline define:vars={{ clave: SITIO.clavePresentacion }}>
+  (() => {
+    const raiz = document.documentElement;
+    const pantalla = document.querySelector('[data-presentacion]');
+    let vista = false;
+    try {
+      vista = sessionStorage.getItem(clave) === '1';
+    } catch {}
+    if (vista || location.hash || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      pantalla.remove();
+      return;
+    }
+    raiz.dataset.presentacion = '';
+    const cerrar = () => {
+      delete raiz.dataset.presentacion;
+      try {
+        sessionStorage.setItem(clave, '1');
+      } catch {}
+      pantalla.remove();
+    };
+    pantalla.addEventListener('animationend', (e) => e.target === pantalla && cerrar());
+    pantalla.addEventListener('click', cerrar);
+    addEventListener('keydown', cerrar, { once: true });
+    // Respaldo: la página nunca queda tapada.
+    setTimeout(cerrar, 3200);
+  })();
+</script>
+
+<style>
+  .presentacion {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    place-items: center;
+    overflow: hidden;
+    color: var(--presentacion-texto);
+    background: var(--presentacion-fondo);
+    clip-path: inset(0 0 0 0);
+    /* Sin desplazar la página de atrás con el dedo mientras está visible */
+    touch-action: none;
+  }
+
+  :global(html[data-presentacion]) .presentacion {
+    display: grid;
+    animation: levantar 0.6s 2s cubic-bezier(0.76, 0, 0.24, 1) forwards;
+  }
+
+  .brillo {
+    position: absolute;
+    width: 70vmax;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: radial-gradient(closest-side, var(--presentacion-brillo), transparent);
+    animation: encender 1.6s ease-out both;
+  }
+
+  .brillo-a {
+    top: -35vmax;
+    left: -25vmax;
+  }
+
+  .brillo-b {
+    right: -30vmax;
+    bottom: -45vmax;
+    animation-delay: 0.2s;
+  }
+
+  .puntos {
+    position: absolute;
+    inset: -40px 0;
+    background-image: radial-gradient(var(--presentacion-puntos) 1px, transparent 1.5px);
+    background-size: 72px 72px;
+    animation: subir 2.6s linear both;
+  }
+
+  .centro {
+    position: relative;
+    display: grid;
+    justify-items: center;
+    gap: 6px;
+    padding-inline: 20px;
+    text-align: center;
+    animation: salir 0.35s 1.75s ease-in forwards;
+  }
+
+  svg {
+    color: var(--presentacion-marca);
+  }
+
+  .ruta {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+    animation: trazar 0.7s 0.25s ease-in-out forwards;
+  }
+
+  .nodo {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: brotar 0.4s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+  }
+
+  .destino {
+    animation-delay: 0.85s;
+  }
+
+  .nombre,
+  .lema {
+    animation: aparecer 0.6s 0.7s ease-out both;
+  }
+
+  .nombre {
+    margin-top: 14px;
+    font-size: clamp(40px, 8vw, 56px);
+    font-weight: 600;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+  }
+
+  .nombre span {
+    font-size: 17px;
+    font-weight: 400;
+    letter-spacing: 0;
+    opacity: 0.75;
+  }
+
+  .lema {
+    animation-delay: 0.95s;
+    opacity: 0.85;
+  }
+
+  @keyframes trazar {
+    to {
+      stroke-dashoffset: 0;
+    }
+  }
+
+  @keyframes brotar {
+    from {
+      transform: scale(0);
+    }
+  }
+
+  @keyframes aparecer {
+    from {
+      opacity: 0;
+      translate: 0 18px;
+      filter: blur(6px);
+    }
+  }
+
+  @keyframes salir {
+    to {
+      opacity: 0;
+      translate: 0 -16px;
+      filter: blur(6px);
+    }
+  }
+
+  @keyframes levantar {
+    to {
+      clip-path: inset(0 0 100% 0);
+    }
+  }
+
+  @keyframes encender {
+    from {
+      opacity: 0;
+      scale: 0.7;
+    }
+  }
+
+  @keyframes subir {
+    from {
+      translate: 0 40px;
+    }
+    to {
+      translate: 0 -40px;
+    }
+  }
+</style>
