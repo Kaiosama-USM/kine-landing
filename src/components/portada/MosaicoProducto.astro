@@ -7,6 +7,10 @@ import { CAPTURAS, type NombreCaptura } from '@/data/capturas';
 
 const principal: NombreCaptura = 'estudiante-mapa';
 const alrededor = (Object.keys(CAPTURAS) as NombreCaptura[]).filter((nombre) => nombre !== principal);
+// Lugar de cada vecina respecto de la central, en el orden en que la rejilla las acomoda.
+const lugares = [[-1, -1], [0, -1], [1, -1], [-1, 0], [1, 0], [-1, 1], [0, 1], [1, 1]];
+// Entran primero las que tocan un lado de la central y después las esquinas.
+const entrada = lugares.map(([x, y]) => `--x: ${x}; --y: ${y}; --retraso: ${x && y ? 0.35 : 0}`);
 ---
 
 <div class="group/mosaico mt-14 data-activo:mt-6 data-activo:h-[280vh] max-[900px]:data-activo:h-[240vh]" data-mosaico>
@@ -19,15 +23,30 @@ const alrededor = (Object.keys(CAPTURAS) as NombreCaptura[]).filter((nombre) => 
         <Captura nombre={principal} class="group-data-activo/mosaico:h-full group-data-activo/mosaico:object-cover" prioridad />
       </div>
       {alrededor.map((nombre, i) => (
-        <Captura nombre={nombre} class={[
+        <Captura nombre={nombre} estilo={entrada[i]} class={[
           // Sin efecto, en teléfonos bastan tres para no alargar la página.
           i > 2 && 'max-[600px]:hidden max-[600px]:group-data-activo/mosaico:block',
-          'group-data-activo/mosaico:h-full group-data-activo/mosaico:object-cover group-data-activo/mosaico:object-top group-data-activo/mosaico:opacity-(--aparicion)',
+          'vecina group-data-activo/mosaico:h-full group-data-activo/mosaico:object-cover group-data-activo/mosaico:object-top',
         ].filter(Boolean).join(' ')} />
       ))}
     </div>
   </div>
 </div>
+
+<style>
+  /* Las esquinas se compensan con la escala para verse igual de redondas durante todo el recorrido. */
+  [data-activo] :global(img) {
+    border-radius: calc(18px / var(--escala, 1));
+  }
+
+  /* Cada vecina llega desde afuera, creciendo un poco mientras aparece. */
+  [data-activo] :global(.vecina) {
+    --p: clamp(0, (var(--aparicion, 0) - var(--retraso)) / 0.6, 1);
+    opacity: var(--p);
+    scale: calc(0.88 + 0.12 * var(--p));
+    translate: calc(var(--x) * (1 - var(--p)) * 120px) calc(var(--y) * (1 - var(--p)) * 120px);
+  }
+</style>
 
 <script>
   import { iniciarMosaico } from '@/scripts/mosaico';
