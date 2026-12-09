@@ -1,6 +1,6 @@
 # Landing de Kiñe
 
-Landing page de **Kiñe by Coworkers.cl**. Astro (sitio estático) y Tailwind CSS 4, sobre Docker.
+Landing page de **Kiñe by Coworkers.cl**. Astro (páginas estáticas) y Tailwind CSS 4, sobre Docker.
 
 ## Desarrollo
 
@@ -23,6 +23,12 @@ Antes de dar un cambio por terminado:
 docker compose exec web npm run check
 docker compose exec web npm run build
 ```
+
+## Formulario de demo
+
+`/contacto` envía a `src/pages/api/contacto.ts`, que firma los datos y los entrega a la API de Correo
+de Coworkers.cl; llegan a `hola@coworkers.cl`. Antes de usarlo, copia `.env.example` a `.env` y completa
+las variables. Sin ellas el formulario pide escribir al correo.
 
 ## Estructura
 
@@ -64,7 +70,7 @@ y de teléfono (9:16, en `movil/`). La lista y sus textos alternativos están en
 docker compose -f docker-compose.prod.yml up -d --build
 ```
 
-nginx sirve el sitio en <http://localhost:8080>.
+Node sirve el sitio en <http://localhost:8080>. La compresión y el TLS quedan a cargo del proxy.
 
 ## Licencia
 

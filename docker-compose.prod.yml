@@ -1,10 +1,15 @@
-# Producción: sitio estático servido por nginx.
+# Producción: sitio estático y /api/contacto servidos por Node. Lee las variables de `.env`.
 services:
   landing:
     build:
       context: .
       dockerfile: docker/Dockerfile
       target: prod
+      args:
+        PUBLIC_TURNSTILE_SITE_KEY: ${PUBLIC_TURNSTILE_SITE_KEY:-}
+    env_file:
+      - path: .env
+        required: false
     restart: unless-stopped
     ports:
       # Por defecto sólo en la propia máquina, para ponerlo detrás de un proxy con TLS.

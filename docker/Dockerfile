@@ -4,12 +4,18 @@ ENV ASTRO_TELEMETRY_DISABLED=1
 COPY package.json package-lock.json ./
 RUN npm ci
 COPY . .
+ARG PUBLIC_TURNSTILE_SITE_KEY
 RUN npm run build
 
-# Sin privilegios: escucha en 8080 y no corre como root.
-FROM nginxinc/nginx-unprivileged:stable-alpine AS prod
-COPY docker/nginx.conf /etc/nginx/conf.d/default.conf
-COPY --from=build /app/dist /usr/share/nginx/html
+# El sitio es estático; el servidor Node existe por /api/contacto. No corre como root.
+FROM node:22-alpine AS prod
+WORKDIR /app
+ENV NODE_ENV=production HOST=0.0.0.0 PORT=8080
+COPY package.json package-lock.json ./
+RUN npm ci --omit=dev
+COPY --from=build /app/dist ./dist
+USER node
 EXPOSE 8080
 HEALTHCHECK --interval=30s --timeout=5s --start-period=5s --retries=3 \
     CMD wget -qO- http://127.0.0.1:8080/ >/dev/null || exit 1
+CMD ["node", "./dist/server/entry.mjs"]

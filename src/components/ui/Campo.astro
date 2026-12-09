@@ -2,20 +2,23 @@
 interface Props {
   etiqueta: string;
   nombre: string;
-  tipo?: 'text' | 'email';
-  autocompletar: 'name' | 'email' | 'organization';
+  tipo?: 'text' | 'email' | 'tel';
+  autocompletar?: 'name' | 'email' | 'organization' | 'tel';
+  maximo: number;
+  /** Con filas se dibuja un área de texto. */
+  filas?: number;
+  opcional?: boolean;
 }
 
-const { etiqueta, nombre, tipo = 'text', autocompletar } = Astro.props;
+const { etiqueta, nombre, tipo = 'text', autocompletar, maximo, filas, opcional = false } = Astro.props;
+const control = 'rounded-[10px] border border-linea bg-fondo px-4 dark:border-tenue/40 dark:bg-superficie';
 ---
 
 <label class="grid gap-1.5 text-sm/[1.6] text-texto">
   {etiqueta}
-  <input
-    class="min-h-12 rounded-[10px] border border-linea bg-fondo px-4 dark:border-tenue/40 dark:bg-superficie"
-    type={tipo}
-    name={nombre}
-    autocomplete={autocompletar}
-    required
-  />
+  {filas ? (
+    <textarea class:list={[control, 'resize-y py-3']} name={nombre} rows={filas} maxlength={maximo} required={!opcional}></textarea>
+  ) : (
+    <input class:list={[control, 'min-h-12']} type={tipo} name={nombre} autocomplete={autocompletar} maxlength={maximo} required={!opcional} />
+  )}
 </label>

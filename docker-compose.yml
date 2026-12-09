@@ -9,6 +9,9 @@ services:
     volumes:
       - .:/app
       - node_modules:/app/node_modules
+    env_file:
+      - path: .env
+        required: false
     environment:
       # En Windows y macOS los cambios del volumen no emiten eventos: hay que sondear.
       - CHOKIDAR_USEPOLLING=true

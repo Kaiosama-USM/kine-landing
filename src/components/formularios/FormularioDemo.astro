@@ -1,15 +1,33 @@
 ---
 import Boton from '@/components/ui/Boton.astro';
 import Campo from '@/components/ui/Campo.astro';
+import { SITIO } from '@/data/sitio';
+
+const claveTurnstile = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY;
 ---
 
-<form class="grid gap-3.5 text-left" data-contacto>
-  <Campo etiqueta="Tu nombre" nombre="nombre" autocompletar="name" />
-  <Campo etiqueta="Correo institucional" nombre="correo" tipo="email" autocompletar="email" />
-  <Campo etiqueta="Universidad" nombre="universidad" autocompletar="organization" />
-  <Boton tipo="submit" grande>Escribir el correo</Boton>
+<form class="text-left" action="/api/contacto" method="post" data-contacto>
+  <fieldset class="grid gap-3.5 disabled:opacity-60" data-contacto-campos>
+    <Campo etiqueta="Tu nombre" nombre="nombre" autocompletar="name" maximo={120} />
+    <Campo etiqueta="Correo institucional" nombre="correo" tipo="email" autocompletar="email" maximo={200} />
+    <Campo etiqueta="Universidad" nombre="universidad" autocompletar="organization" maximo={160} />
+    <Campo etiqueta="Teléfono" nombre="telefono" tipo="tel" autocompletar="tel" maximo={40} />
+    <Campo etiqueta="¿Qué te gustaría ver? (opcional)" nombre="mensaje" maximo={1700} filas={3} opcional />
+
+    <!-- Trampa para bots: fuera de la vista y del recorrido con teclado. -->
+    <div class="absolute -left-[9999px]" aria-hidden="true">
+      <label>No llenes esto <input type="text" name="empresa_web" tabindex="-1" autocomplete="off" /></label>
+    </div>
+    <div class="cf-turnstile" data-sitekey={claveTurnstile} data-language="es" data-size="flexible"></div>
+
+    <Boton tipo="submit" grande><span data-contacto-etiqueta>Enviar solicitud</span></Boton>
+  </fieldset>
+  <p class="mt-3.5 rounded-[10px] border border-acento px-4 py-3 text-[15px] text-texto data-error:border-red-600" role="status" data-contacto-estado hidden></p>
+  <noscript><p class="mt-3.5 text-[15px]">Para enviar el formulario activa JavaScript o escríbenos a {SITIO.correo}.</p></noscript>
 </form>
-<p class="mt-3.5 text-[13px]">Se abre tu programa de correo con el mensaje listo para enviar.</p>
+<p class="mt-3.5 text-[13px]">
+  Usamos tus datos solo para coordinar la demo. <a class="underline underline-offset-4 hover:text-acento" href={`${SITIO.web}/privacidad`}>Privacidad</a>
+</p>
 
 <script>
   import { iniciarContacto } from '@/scripts/contacto';
