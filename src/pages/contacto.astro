@@ -1,16 +1,12 @@
 ---
 import Layout from '@/layouts/Layout.astro';
-import Marca from '@/components/marca/Marca.astro';
-import BotonTema from '@/components/ui/BotonTema.astro';
+import CabeceraSimple from '@/components/layout/CabeceraSimple.astro';
 import FormularioDemo from '@/components/formularios/FormularioDemo.astro';
 ---
 
 <Layout title="Agendar demo · Kiñe" description="Coordina una demostración de Kiñe para tu universidad.">
   <div class="flex min-h-screen flex-col">
-    <header class="flex h-[68px] items-center justify-between px-[clamp(16px,3vw,40px)]">
-      <a href="/" aria-label="Kiñe, inicio"><Marca /></a>
-      <BotonTema />
-    </header>
+    <CabeceraSimple />
     <main class="grid flex-1 place-items-center px-5 py-10 text-center">
       <div class="w-full max-w-[520px]">
         <h1 class="titular">Veamos Kiñe con tus cursos</h1>

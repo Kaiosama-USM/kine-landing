@@ -1,0 +1,18 @@
+---
+interface Props {
+  version: number;
+  actualizado: Date;
+  vigente: boolean;
+}
+
+const { version, actualizado, vigente } = Astro.props;
+const fecha = actualizado.toLocaleDateString('es-CL', { dateStyle: 'long', timeZone: 'UTC' });
+---
+
+<p class="mt-3 text-[15px]">Versión {version} · {fecha}</p>
+{!vigente && (
+  <p class="mt-5 rounded-[10px] bg-ambar-suave px-4 py-3 text-[15px] text-sobre-suave" role="note">
+    <strong>Todavía no rige.</strong> Este texto está en revisión legal. Kiñe sigue en desarrollo y no
+    tiene datos reales de estudiantes.
+  </p>
+)}

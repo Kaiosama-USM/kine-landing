@@ -11,15 +11,15 @@ export interface Enlace {
   href: string;
 }
 
-const paraQuien: Enlace = { texto: 'Para quién', href: '#para-quien' };
-const comoSeConecta: Enlace = { texto: 'Cómo se conecta', href: '#como-se-conecta' };
-const garantias: Enlace = { texto: 'Garantías', href: '#garantias' };
+const paraQuien: Enlace = { texto: 'Para quién', href: '/#para-quien' };
+const comoSeConecta: Enlace = { texto: 'Cómo se conecta', href: '/#como-se-conecta' };
+const garantias: Enlace = { texto: 'Garantías', href: '/#garantias' };
 
 export const NAVEGACION: Enlace[] = [
   paraQuien,
   comoSeConecta,
   garantias,
-  { texto: 'Preguntas', href: '#preguntas' },
+  { texto: 'Preguntas', href: '/#preguntas' },
 ];
 
 export const PIE: { titulo: string; enlaces: Enlace[] }[] = [
@@ -27,8 +27,16 @@ export const PIE: { titulo: string; enlaces: Enlace[] }[] = [
   {
     titulo: 'Ayuda',
     enlaces: [
-      { texto: 'Preguntas frecuentes', href: '#preguntas' },
+      { texto: 'Preguntas frecuentes', href: '/#preguntas' },
       { texto: 'Agendar demo', href: SITIO.rutaDemo },
+    ],
+  },
+  {
+    titulo: 'Legal',
+    enlaces: [
+      { texto: 'Términos y condiciones', href: '/legal/terminos' },
+      { texto: 'Privacidad', href: '/legal/privacidad' },
+      { texto: 'Propiedad intelectual', href: '/legal/propiedad-intelectual' },
     ],
   },
   {

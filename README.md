@@ -42,6 +42,7 @@ las variables. Sin ellas el formulario pide escribir al correo.
 | `src/components/portada` | La pantalla de presentación y el mosaico de pantallas. |
 | `src/components/layout`, `marca` | Cabecera, pie y logotipo. |
 | `src/data` | Textos y listas, con sus tipos. |
+| `src/content/legal` | Documentos legales en Markdown. Se generan desde el expediente: no se editan a mano. |
 | `src/scripts` | Comportamiento en el navegador, en TypeScript. |
 | `src/styles` | Tokens de color y estilos base. |
 
@@ -57,6 +58,11 @@ las variables. Sin ellas el formulario pide escribir al correo.
 - **Importaciones con el alias `@/`**.
 - **Accesibilidad:** HTML semántico, uso con teclado, foco visible y `prefers-reduced-motion`.
 - Cada cambio visual se revisa en escritorio, móvil y tema oscuro.
+
+## Documentos legales
+
+`/legal/terminos`, `/legal/privacidad` y `/legal/propiedad-intelectual` salen de `src/content/legal`.
+Mientras `vigente` sea `false`, la página avisa que el texto todavía no rige y no se indexa.
 
 ## Capturas
 
