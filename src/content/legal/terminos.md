@@ -67,7 +67,11 @@ f) sincronización con el Moodle de la Institución mediante un complemento.
 
 **5.1.** La Institución decide quién usa Kiñe y con qué rol. Mantiene esa lista al día y retira a quien deja de pertenecer.
 
-**5.2.** Cada cuenta es personal.
+**5.2.** Cada cuenta es personal y corresponde a una persona identificada:
+
+a) si la Institución usa Moodle, ella la identifica con sus propias cuentas y puede decir a quién corresponde cada una;
+
+b) si usa Kiñe sin Moodle, entrega nombre, correo y RUT de cada persona, o su pasaporte si no tiene RUT. La Empresa los usa solo para identificarla.
 
 **5.3.** Si la Institución detecta un acceso indebido, avisa a [seguridad@kiñe.cl](mailto:seguridad@xn--kie-8ma.cl) a más tardar 24 horas después de saberlo.
 

@@ -32,7 +32,7 @@ Si no sabes a quién escribir, escríbenos a nosotros: te ayudamos a llegar a qu
 | Datos | Para qué | Por qué podemos |
 |---|---|---|
 | Nombre, correo, identificador de Moodle, rol y matrícula | Darte acceso y mostrar tu nombre a tus docentes | Encargo de tu institución |
-| Contraseña protegida, solo si entras sin Moodle | Que puedas ingresar | Encargo de tu institución |
+| RUT, o pasaporte si no tienes RUT, y contraseña protegida. **Solo si tu institución usa Kiñe sin Moodle** | Comprobar quién eres, no duplicar cuentas y dejar constancia de lo que aceptas | Encargo de tu institución |
 | Respuestas, comentarios y puntajes | Practicar, evaluar y darte retroalimentación | Encargo de tu institución |
 | Temas que abres y completas, y cuándo | Mostrar tu avance y apoyarte | Encargo de tu institución |
 | Puntos, insignias, racha, alias y mascota | Motivar el estudio | Encargo de tu institución |
@@ -43,7 +43,7 @@ Si no sabes a quién escribir, escríbenos a nosotros: te ayudamos a llegar a qu
 | Nombre, cargo y correo de quien representa a una institución | Firmar, cobrar y dar soporte | El contrato y las leyes tributarias |
 | Lo que escribes en el formulario del sitio | Responderte y coordinar una demostración | Tu solicitud |
 
-No pedimos RUT, fecha de nacimiento, dirección, ubicación ni datos de salud. Por favor, no los escribas en tus respuestas.
+Si entras desde Moodle no pedimos tu RUT: tu institución ya te identifica. Nunca pedimos fecha de nacimiento, dirección, ubicación ni datos de salud. Por favor, no escribas esos datos ni tu RUT en tus respuestas.
 
 ## 3. De dónde vienen y quién los ve
 
@@ -53,7 +53,7 @@ No pedimos RUT, fecha de nacimiento, dirección, ubicación ni datos de salud. P
 
 - **Tus compañeros:** tu alias en el ranking. Puedes mostrar tu nombre o esconderte.
 - **Tus docentes:** tu nombre real, tus respuestas, tu avance y tu participación en su asignatura. Pueden descargar informes.
-- **La administración de tu institución:** los informes de sus asignaturas.
+- **La administración de tu institución:** los informes de sus asignaturas y, si usa Kiñe sin Moodle, tu RUT o pasaporte. Tus docentes y compañeros no lo ven.
 - **El equipo de Kiñe:** puede ver datos con nombre para dar soporte y proteger el servicio. En casos justificados puede entrar en tu nombre por un máximo de 45 minutos, y eso queda registrado.
 
 ## 4. Cómo medimos el uso
@@ -104,7 +104,7 @@ Podemos registrar los días en que entras, los minutos aproximados en cada tema,
 
 | Datos | Plazo |
 |---|---|
-| Cuenta, matrícula y rol | Mientras dure el contrato con tu institución, y 60 días más |
+| Cuenta, RUT o pasaporte, matrícula y rol | Mientras dure el contrato con tu institución, y 60 días más |
 | Respuestas, avance, puntos y mascota | Hasta 12 meses después de terminar la asignatura, o lo que decida tu institución |
 | Material de docentes | Mientras dure el contrato, y 60 días más |
 | Detalle de uso: visitas, minutos y clics | 12 meses |
