@@ -69,9 +69,11 @@ f) sincronización con el Moodle de la Institución mediante un complemento.
 
 **5.2.** Cada cuenta es personal y corresponde a una persona identificada:
 
-a) si la Institución usa Moodle, ella la identifica con sus propias cuentas y puede decir a quién corresponde cada una;
+a) la primera vez que entra, la persona escribe o confirma su RUT, o su pasaporte si no tiene RUT;
 
-b) si usa Kiñe sin Moodle, entrega nombre, correo y RUT de cada persona, o su pasaporte si no tiene RUT. La Empresa los usa solo para identificarla.
+b) también acepta las reglas de la Parte B y recibe la Política de Privacidad. Sin este paso no se abre la aplicación;
+
+c) la Institución puede decir a quién corresponde cada cuenta y ayuda a quien no pueda completar este paso. La Empresa usa el RUT o pasaporte solo para identificar a la persona.
 
 **5.3.** Si la Institución detecta un acceso indebido, avisa a [seguridad@kiñe.cl](mailto:seguridad@xn--kie-8ma.cl) a más tardar 24 horas después de saberlo.
 
@@ -345,7 +347,7 @@ c) hay un peligro grave y actual para la vida o la integridad de una persona, y 
 
 Tu institución contrató Kiñe para apoyar tus asignaturas. **Tú no pagas nada.** Estas son las reglas para usarlo.
 
-**1. Tu cuenta es tuya.** No la compartas. Si crees que alguien entró, avisa a tu institución.
+**1. Tu cuenta es tuya.** La primera vez te pedimos tu RUT, o tu pasaporte si no tienes RUT, y que aceptes estas reglas. No compartas tu cuenta. Si crees que alguien entró, avisa a tu institución.
 
 **2. Respeta a las demás personas.** Tu alias y el nombre de tu mascota no pueden insultar, suplantar ni exponer a nadie.
 
