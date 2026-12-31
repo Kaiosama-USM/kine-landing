@@ -87,7 +87,7 @@ Podemos registrar los días en que entras, los minutos aproximados en cada tema,
 |---|---|---|---|
 | Universidad Técnica Federico Santa María, sede Concepción | Alojar los servidores, cedidos sin costo durante el desarrollo y la validación | Los datos guardados en Kiñe | Chile |
 | Cloudflare, empresa de Estados Unidos | Recibir y proteger las conexiones | Tu dirección IP y los datos mientras pasan. No guardamos datos ahí a propósito | Red mundial |
-| Servidor de mensajes de Coworkers | Traer los avisos desde Moodle | Tu número en Moodle, asignaturas y rol. Tu nombre y correo, solo si tu institución lo elige | Chile |
+| Sistema de avisos de Coworkers | Traer los avisos desde Moodle | Tu número en Moodle, asignaturas y rol. Tu nombre y correo, solo si tu institución lo elige | Chile |
 
 **Autoridades:** podemos entregar datos, o dar acceso a nuestros servidores, al Ministerio Público, la PDI, Carabineros, los tribunales u otra autoridad competente. Lo hacemos cuando una orden o la ley lo exige o lo permite, o si hay un peligro grave para una persona.
 
@@ -132,11 +132,13 @@ Desde el 15-10-2027 indicaremos aquí si cada país tiene un nivel adecuado de p
 
 ## 9. Cómo los protegemos
 
-- Los datos de cada institución están separados por reglas dentro de la base de datos.
+- Cada institución ve solo sus propios datos.
 - La conexión con la página va cifrada.
 - Las contraseñas se guardan de una forma que nadie puede leer.
 - Los cambios importantes quedan en un historial.
-- El equipo entra con cuentas que se comprueban cada pocos minutos, y entrar en nombre de otra persona exige un motivo.
+- Solo el personal autorizado entra a los sistemas, con su propia cuenta. Entrar en nombre de otra persona exige un motivo.
+
+Por seguridad no publicamos el detalle técnico. Tu institución lo recibe con su contrato.
 
 Ningún sistema es infalible. Si ocurre un incidente que te afecte, avisaremos a tu institución y, cuando la ley lo exija, también a ti.
 
