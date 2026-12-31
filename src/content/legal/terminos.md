@@ -57,7 +57,7 @@ e) las funciones con IA de la cláusula 7;
 
 f) sincronización con el Moodle de la Institución mediante un complemento.
 
-**4.2.** La gamificación es parte de Kiñe y está siempre activa, salvo lo que diga el anexo para establecimientos escolares del DPA. Las funciones en prueba («beta») pueden cambiar o fallar más, y la Empresa lo dice antes de activarlas.
+**4.2.** La gamificación es parte de Kiñe y está siempre activa. Las funciones en prueba («beta») pueden cambiar o fallar más, y la Empresa lo dice antes de activarlas.
 
 **4.3.** Kiñe apoya el estudio. No reemplaza al sistema académico oficial ni emite calificaciones oficiales.
 
