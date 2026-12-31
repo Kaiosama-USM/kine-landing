@@ -156,9 +156,12 @@ Publicaremos en esta página la lista de estudios.
 
 ## 11. Menores de edad
 
-Kiñe está pensada para educación superior. Hoy no se ofrece a colegios.
+Kiñe se ofrece a instituciones de educación superior y a colegios. Antes de usarla, un colegio firma con nosotros un anexo que protege a sus estudiantes.
 
-Si tienes menos de 18 años y tu institución usa Kiñe, ella debe informarte y obtener las autorizaciones que correspondan. Si crees que tratamos datos de un menor sin autorización, escríbenos y lo revisamos.
+- **Si tienes menos de 14 años,** tu colegio necesita el permiso de tu madre, tu padre o la persona adulta que te cuida. Pueden retirarlo cuando quieran.
+- **Si tienes entre 14 y 17 años,** tu institución debe informarte con palabras claras. Tú también puedes ejercer los derechos de la sección 12.
+
+Tu institución debe obtener las autorizaciones que correspondan. Si crees que tratamos datos de un menor sin autorización, escríbenos y lo revisamos.
 
 ## 12. Tus derechos
 
