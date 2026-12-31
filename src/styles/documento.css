@@ -1,0 +1,93 @@
+/* Texto largo que viene de Markdown. Sigue la identidad de los documentos de Coworkers:
+   títulos en negrita, números morados y tablas con borde lila. */
+@layer components {
+  .documento {
+    overflow-wrap: anywhere;
+  }
+
+  .documento > * + * {
+    margin-top: 1rem;
+  }
+
+  .documento :is(h2, h3) {
+    font-weight: 700;
+  }
+
+  .documento h2 {
+    margin-top: 3rem;
+    font-size: 28px;
+  }
+
+  .documento h3 {
+    margin-top: 2rem;
+    font-size: 20px;
+    color: var(--acento);
+  }
+
+  .documento strong {
+    color: var(--texto);
+    font-weight: 600;
+  }
+
+  .documento a {
+    color: var(--acento);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+
+  .documento ul {
+    list-style: disc;
+    padding-left: 1.4rem;
+  }
+
+  .documento li + li {
+    margin-top: 0.4rem;
+  }
+
+  .documento table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+    line-height: 1.45;
+    overflow-wrap: break-word;
+  }
+
+  .documento :is(th, td) {
+    border: 1px solid var(--lila);
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  .documento th {
+    background: var(--superficie);
+    color: var(--texto);
+    font-weight: 600;
+  }
+
+  /* En el teléfono la tabla se desliza sola y la página no se ensancha. */
+  @media (max-width: 640px) {
+    .documento table {
+      display: block;
+      overflow-x: auto;
+    }
+
+    .documento :is(th, td) {
+      min-width: 130px;
+    }
+  }
+
+  @media print {
+    .documento {
+      font-size: 10pt;
+    }
+
+    .documento :is(h2, h3) {
+      break-after: avoid;
+    }
+
+    .documento tr {
+      break-inside: avoid;
+    }
+  }
+}

@@ -1,0 +1,34 @@
+---
+import { getCollection, render } from 'astro:content';
+import type { CollectionEntry } from 'astro:content';
+import Layout from '@/layouts/Layout.astro';
+import CabeceraSimple from '@/components/layout/CabeceraSimple.astro';
+import PieDePagina from '@/components/layout/PieDePagina.astro';
+import EstadoDocumento from '@/components/legal/EstadoDocumento.astro';
+import IndiceDocumento from '@/components/legal/IndiceDocumento.astro';
+import '@/styles/documento.css';
+
+export async function getStaticPaths() {
+  const documentos = await getCollection('legal');
+  return documentos.map((documento) => ({ params: { documento: documento.id }, props: { documento } }));
+}
+
+interface Props {
+  documento: CollectionEntry<'legal'>;
+}
+
+const { documento } = Astro.props;
+const { titulo, descripcion, version, actualizado, vigente } = documento.data;
+const { Content, headings } = await render(documento);
+---
+
+<Layout title={`${titulo} · Kiñe`} description={descripcion} indexable={vigente}>
+  <CabeceraSimple />
+  <main class="mx-auto w-[min(100%-40px,760px)] py-10">
+    <h1 class="titular">{titulo}</h1>
+    <EstadoDocumento version={version} actualizado={actualizado} vigente={vigente} />
+    <IndiceDocumento titulos={headings} />
+    <article class="documento mt-10"><Content /></article>
+  </main>
+  <PieDePagina />
+</Layout>

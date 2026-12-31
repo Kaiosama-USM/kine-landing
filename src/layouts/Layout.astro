@@ -5,10 +5,14 @@ import { SITIO } from '@/data/sitio';
 interface Props {
   title: string;
   description?: string;
+  indexable?: boolean;
 }
 
-const { title, description = 'Kiñe by Coworkers.cl: aprendizaje adaptativo sobre Moodle.' } =
-  Astro.props;
+const {
+  title,
+  description = 'Kiñe by Coworkers.cl: aprendizaje adaptativo sobre Moodle.',
+  indexable = true,
+} = Astro.props;
 ---
 
 <!doctype html>
@@ -18,6 +22,7 @@ const { title, description = 'Kiñe by Coworkers.cl: aprendizaje adaptativo sobr
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
     <meta name="theme-color" content="" />
+    {!indexable && <meta name="robots" content="noindex" />}
     <title>{title}</title>
     <!-- El tema se fija antes del primer pintado para que no haya destello. -->
     <script is:inline define:vars={{ clave: SITIO.claveTema }}>
