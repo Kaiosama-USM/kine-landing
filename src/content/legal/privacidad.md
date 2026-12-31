@@ -88,7 +88,6 @@ Podemos registrar los días en que entras, los minutos aproximados en cada tema,
 | Universidad Técnica Federico Santa María, sede Concepción | Alojar los servidores, cedidos sin costo durante el desarrollo y la validación | Los datos guardados en Kiñe | Chile |
 | Cloudflare, empresa de Estados Unidos | Recibir y proteger las conexiones | Tu dirección IP y los datos mientras pasan. No guardamos datos ahí a propósito | Red mundial |
 | Servidor de mensajes de Coworkers | Traer los avisos desde Moodle | Tu número en Moodle, asignaturas y rol. Tu nombre y correo, solo si tu institución lo elige | Chile |
-| Google | Entregar la tipografía de la página | Tu dirección IP y datos del navegador | Empresa de Estados Unidos |
 
 **Autoridades:** podemos entregar datos, o dar acceso a nuestros servidores, al Ministerio Público, la PDI, Carabineros, los tribunales u otra autoridad competente. Lo hacemos cuando una orden o la ley lo exige o lo permite, o si hay un peligro grave para una persona.
 
