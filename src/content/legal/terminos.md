@@ -105,7 +105,7 @@ f) extraer datos en masa con programas no autorizados.
 
 **7.1.** Kiñe usa IA para proponer resúmenes, preguntas y pautas, orientar a estudiantes con un tutor y evaluar las respuestas abiertas de los quizzes creados con IA.
 
-**7.2.** La IA puede equivocarse. **Lo que crea la IA de Kiñe se muestra a los estudiantes sin que un docente lo apruebe antes.** El docente puede editarlo en cualquier momento.
+**7.2.** La IA puede equivocarse. Los resúmenes, preguntas y pautas que crea la IA quedan en borrador hasta que un docente los publica. El tutor responde al instante, sin revisión previa.
 
 **7.3.** La evaluación de la IA sirve para practicar y avanzar en el mapa. No es una calificación oficial.
 
