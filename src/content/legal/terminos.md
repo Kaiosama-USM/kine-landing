@@ -10,7 +10,7 @@ vigente: false
 
 ### 1. Partes
 
-**1.1.** Estas condiciones regulan el servicio Kiñe entre **Coworkers SpA**, RUT 78.508.844-1, con domicilio en Osorno, representada por su gerente general, Matías Javier Maldonado Águila (la «Empresa»), y la institución educativa que firma el Contrato de Servicio (la «Institución»).
+**1.1.** Estas condiciones regulan el servicio Kiñe entre **Coworkers SpA**, RUT 78.508.844-1, con domicilio en Concepción, representada por su gerente general, Matías Javier Maldonado Águila (la «Empresa»), y la institución educativa que firma el Contrato de Servicio (la «Institución»).
 
 **1.2.** Quien firma por la Institución declara que puede obligarla.
 
@@ -371,4 +371,4 @@ Tu institución contrató Kiñe para apoyar tus asignaturas. **Tú no pagas nada
 
 **12. Tus derechos no cambian.** Ninguna regla de aquí te quita derechos que te da la ley.
 
-**13. ¿Dudas?** Escríbenos a hola@coworkers.cl.
+**13. ¿Dudas?** Escríbenos a [hola@coworkers.cl](mailto:hola@coworkers.cl).

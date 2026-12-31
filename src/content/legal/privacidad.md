@@ -23,7 +23,7 @@ vigente: false
 | Nos escribes desde el sitio público | Coworkers SpA | [privacidad@kiñe.cl](mailto:privacidad@xn--kie-8ma.cl) |
 | Representas a una institución que nos contrata | Coworkers SpA | [privacidad@kiñe.cl](mailto:privacidad@xn--kie-8ma.cl) |
 
-**Coworkers SpA**, RUT 78.508.844-1, Osorno, Chile. Representante: Matías Javier Maldonado Águila, gerente general.
+**Coworkers SpA**, RUT 78.508.844-1, Concepción, Chile. Representante: Matías Javier Maldonado Águila, gerente general.
 
 Si no sabes a quién escribir, escríbenos a nosotros: te ayudamos a llegar a quien corresponde.
 

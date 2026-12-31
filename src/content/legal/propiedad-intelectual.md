@@ -114,7 +114,7 @@ e) reclama derechos sobre él.
 |---|---|
 | Representante para notificaciones | Matías Javier Maldonado Águila, gerente general |
 | Correo | [autoria@kiñe.cl](mailto:autoria@xn--kie-8ma.cl) |
-| Domicilio | Coworkers SpA, Osorno, Chile |
+| Domicilio | Coworkers SpA, Concepción, Chile |
 
 **10.2.** El aviso debe incluir: quién es y en qué calidad reclama, qué obra es, dónde está en Kiñe, por qué no hay permiso y cómo contactarlo.
 
