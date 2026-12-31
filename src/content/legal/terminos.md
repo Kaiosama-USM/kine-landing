@@ -263,7 +263,7 @@ e) todo lo que la ley no permite limitar.
 
 ### 21. Menores de edad y establecimientos escolares
 
-**21.1.** Kiñe se ofrece también a establecimientos de educación básica y media. Su uso empieza solo después de firmar el anexo E del DPA y de cumplir lo que ese anexo exige antes de empezar.
+**21.1.** Kiñe se ofrece también a establecimientos de educación media, desde 1.º medio. Su uso empieza solo después de firmar el anexo E del DPA y de cumplir lo que ese anexo exige antes de empezar.
 
 **21.2.** La Institución informa si tendrá estudiantes menores de 18 años y obtiene la autorización que corresponda.
 
