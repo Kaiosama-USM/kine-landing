@@ -2,14 +2,14 @@
 titulo: "Política de Privacidad de Kiñe"
 descripcion: "Qué datos trata Kiñe, para qué y qué puedes pedir."
 version: 1
-actualizado: 2026-12-29
+actualizado: 2026-12-31
 vigente: false
 ---
 
 ## En breve
 
 - Tu institución contrató Kiñe y decide sobre los datos de tus asignaturas. Nosotros los tratamos por encargo de ella.
-- Guardamos tu nombre, tu correo, lo que respondes, cómo avanzas y cómo usas Kiñe.
+- Guardamos tu nombre, tu correo, tu RUT o pasaporte, lo que respondes, cómo avanzas y cómo usas Kiñe.
 - No vendemos tus datos, no mostramos publicidad y no entrenamos modelos de IA con ellos.
 - La IA de Kiñe funciona en servidores que administramos nosotros. No enviamos tus respuestas a ChatGPT, Claude ni servicios parecidos.
 - Puedes pedir una copia de tus datos, corregirlos, eliminarlos u oponerte a algunos usos. Es gratis.
@@ -20,10 +20,11 @@ vigente: false
 |---|---|---|
 | Usas Kiñe en tus asignaturas | Tu institución | El contacto de datos de tu institución |
 | Calculamos totales para mejorar Kiñe (sección 4) | Coworkers SpA | [privacidad@kiñe.cl](mailto:privacidad@xn--kie-8ma.cl) |
+| Preparamos resultados por grupo para investigar (sección 10) | Coworkers SpA, si tu institución lo autorizó | [privacidad@kiñe.cl](mailto:privacidad@xn--kie-8ma.cl) |
 | Nos escribes desde el sitio público | Coworkers SpA | [privacidad@kiñe.cl](mailto:privacidad@xn--kie-8ma.cl) |
 | Representas a una institución que nos contrata | Coworkers SpA | [privacidad@kiñe.cl](mailto:privacidad@xn--kie-8ma.cl) |
 
-**Coworkers SpA**, RUT 78.508.844-1, Concepción, Chile. Representante: Matías Javier Maldonado Águila, gerente general.
+**Coworkers SpA**, RUT 78.508.844-1, Colo Colo 379, oficina 706, edificio Amanecer, Concepción, Chile. Representante: Matías Javier Maldonado Águila, gerente general.
 
 Si no sabes a quién escribir, escríbenos a nosotros: te ayudamos a llegar a quien corresponde.
 
@@ -75,7 +76,7 @@ Podemos registrar los días en que entras, los minutos aproximados en cada tema,
 
 **Qué consecuencias tiene:** afecta tu avance en Kiñe. No es una nota oficial y tu institución no puede calificarte usando solo ese resultado.
 
-**Se puede equivocar.** Lo que crea la IA puede aparecer sin que tu docente lo haya revisado antes.
+**Se puede equivocar.** Tu docente publica los resúmenes, preguntas y pautas que crea la IA. Las respuestas del tutor y la evaluación aparecen al instante, sin que nadie las revise antes.
 
 **Perfiles:** el informe de tus docentes puede marcar una alerta si participas poco, estudias en pocos días distintos o avanzas menos de lo esperado. Sirve para ofrecerte apoyo.
 
@@ -118,6 +119,8 @@ Podemos registrar los días en que entras, los minutos aproximados en cada tema,
 | Contactos de instituciones y facturas | Lo que exija la ley tributaria: 6 años |
 | Mensajes del formulario público | 12 meses desde el último contacto |
 
+**Si termina el contrato con tu institución,** borramos todo dentro de los 60 días siguientes, aunque la tabla diga un plazo mayor, y las copias de respaldo dentro de los 90 días posteriores. Solo queda lo que una ley nos obligue a guardar.
+
 **Borrar tiene dos pasos.** Primero el dato se oculta y se puede recuperar durante 30 días, por si fue un error. Después se destruye, o se convierte en cifras que no permiten identificar a nadie.
 
 ## 8. Datos fuera de Chile
@@ -144,13 +147,15 @@ Ningún sistema es infalible. Si ocurre un incidente que te afecte, avisaremos a
 
 ## 10. Investigación
 
-Podemos preparar **resultados por grupo** para estudios sobre educación. Por ejemplo: «quienes estudian tres días por semana avanzan más». Tu institución lo permite una vez, en su contrato con nosotros.
+Podemos preparar **resultados por grupo** para estudios sobre educación. Por ejemplo: «quienes estudian tres días por semana avanzan más». Tu institución decide si lo permite, una vez, en su contrato con nosotros.
 
 - Esos resultados no llevan tu nombre, ningún código tuyo ni lo que escribes.
 - No mostramos grupos de menos de 5 personas.
 - Antes de entregarlos, probamos que no se pueda volver a nadie.
 
 **Si un estudio necesita tus datos en detalle,** aunque sea sin tu nombre, te pediremos permiso aparte. Decir que no, o retirarte, no afecta tus asignaturas.
+
+**Si tienes menos de 18 años,** no usamos tus datos para investigar, salvo que una revisión legal y ética propia lo permita.
 
 Publicaremos en esta página la lista de estudios.
 
@@ -175,14 +180,14 @@ Puedes pedir:
 - **Portabilidad** (desde el 15-10-2027): recibir en un formato común los datos que entregaste, en los casos que permite la ley.
 - **Retirar tu consentimiento** cuando lo hayas dado, tan fácil como lo diste. No afecta lo que se hizo antes.
 
-**Cómo:** escribe a tu institución o a [privacidad@kiñe.cl](mailto:privacidad@xn--kie-8ma.cl) con tu nombre, tu institución y lo que necesitas. Solo te pediremos lo justo para comprobar que eres tú.
+**Cómo:** escribe a tu institución o a [privacidad@kiñe.cl](mailto:privacidad@xn--kie-8ma.cl) con tu nombre, tu institución y lo que necesitas. Solo te pediremos lo justo para comprobar que eres tú. Si nos escribes por algo que decide tu institución, se lo reenviamos el mismo día hábil. Si llega después de las 18:00, en la mañana del día hábil siguiente.
 
 **En cuánto tiempo:**
 
 | Fecha | Plazo | Si no respondemos o no estás conforme |
 |---|---|---|
 | Hasta el 14-10-2027 | 2 días hábiles | Puedes ir al juzgado civil |
-| Desde el 15-10-2027 | 30 días corridos, prorrogables una vez. El bloqueo, 2 días hábiles | Puedes reclamar ante la Agencia de Protección de Datos Personales |
+| Desde el 15-10-2027 | 30 días corridos, prorrogables una vez. El bloqueo, 2 días hábiles | Puedes reclamar ante la Agencia de Protección de Datos Personales dentro de 30 días hábiles |
 
 ## 13. Cookies y datos en tu navegador
 
@@ -194,7 +199,7 @@ No usamos cookies de publicidad ni de seguimiento entre sitios. Cloudflare puede
 
 ## 14. Sitio público y formulario
 
-Si pides una demostración, guardamos tu nombre, correo, universidad, teléfono, mensaje y dirección IP para responderte y evitar abusos. Pasan por Cloudflare, que comprueba que no eres un programa, y llegan al sistema de correo de Coworkers.
+Si pides una demostración, guardamos tu nombre, correo, institución, teléfono, mensaje y dirección IP para responderte y evitar abusos. Pasan por Cloudflare, que comprueba que no eres un programa, y llegan al sistema de correo de Coworkers.
 
 Para enviarte publicidad te pediríamos permiso aparte.
 
