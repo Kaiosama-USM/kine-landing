@@ -18,7 +18,7 @@ vigente: false
 
 - **Kiñe** o **Plataforma:** el software web que organiza el material de una asignatura en un mapa, con práctica, avance, gamificación y funciones de inteligencia artificial (IA).
 - **Contrato de Servicio:** el documento que firman las partes y que incorpora estos Términos.
-- **Orden de Servicio:** el anexo 1 del Contrato de Servicio. Fija plazo, asignaturas, usuarios y funciones activadas.
+- **Orden de Servicio:** el anexo 1 del Contrato de Servicio. Fija plazo, modalidad y número de usuarios.
 - **Personas Usuarias:** docentes, estudiantes y administradores autorizados por la Institución.
 - **Material:** los archivos y textos que la Institución o sus docentes suben o conectan.
 - **Contenido Generado:** mapas, resúmenes, preguntas, pautas y comentarios hechos con ayuda de la Plataforma, incluida la IA.
@@ -57,11 +57,13 @@ e) las funciones con IA de la cláusula 7;
 
 f) sincronización con el Moodle de la Institución mediante un complemento.
 
-**4.2.** La Orden de Servicio indica qué funciones se activan. Las que estén en prueba («beta») pueden cambiar o fallar más, y la Empresa lo dice antes de activarlas.
+**4.2.** La gamificación es parte de Kiñe y está siempre activa. Las funciones en prueba («beta») pueden cambiar o fallar más, y la Empresa lo dice antes de activarlas.
 
 **4.3.** Kiñe apoya el estudio. No reemplaza al sistema académico oficial ni emite calificaciones oficiales.
 
-**4.4.** Para usar Kiñe con Moodle, la Institución instala el complemento en una versión compatible y mantiene su servidor en funcionamiento.
+**4.4.** Para usar Kiñe con Moodle, la Institución instala el complemento, usa una versión de Moodle compatible y mantiene su servidor en funcionamiento. La Empresa publica en su sitio web las versiones compatibles.
+
+**4.5.** Antes de actualizar Moodle, la Institución revisa esa lista. Si pasa a una versión que no está en ella, Kiñe puede dejar de funcionar, y la Empresa no responde por las fallas que cause ese cambio.
 
 ### 5. Cuentas y roles
 
@@ -103,7 +105,7 @@ f) extraer datos en masa con programas no autorizados.
 
 **7.1.** Kiñe usa IA para proponer resúmenes, preguntas y pautas, orientar a estudiantes con un tutor y evaluar las respuestas abiertas de los quizzes creados con IA.
 
-**7.2.** La IA puede equivocarse. **Lo que crea la IA de Kiñe se muestra a los estudiantes sin que un docente lo apruebe antes.** El docente puede editarlo en cualquier momento.
+**7.2.** La IA puede equivocarse. Los resúmenes, preguntas y pautas que crea la IA quedan en borrador hasta que un docente los publica. El tutor responde al instante, sin revisión previa.
 
 **7.3.** La evaluación de la IA sirve para practicar y avanzar en el mapa. No es una calificación oficial.
 
@@ -149,11 +151,11 @@ f) extraer datos en masa con programas no autorizados.
 
 ### 12. Precio y pago
 
-**12.1.** El servicio cuesta **2 dólares de Estados Unidos (USD) al mes por cada usuario**, más el IVA que corresponda. Usuario es cada estudiante, docente o administrador de la Institución con cuenta activa en el mes.
+**12.1.** El servicio cuesta **2 dólares de Estados Unidos (USD) al mes por cada usuario**, más el IVA que corresponda. Se cobra el número de usuarios de la Orden de Servicio, por todos los meses del plazo contratado. Usuario es cada estudiante, docente o administrador de la Institución con cuenta activa.
 
-**12.2.** El piloto no se cobra. Termina en la fecha de la Orden de Servicio y no pasa solo a un plan pagado.
+**12.2.** El piloto no se cobra y dura al menos 3 meses. Termina en la fecha de la Orden de Servicio y no pasa solo a un plan pagado.
 
-**12.3.** La factura se emite en pesos, al dólar observado del día de emisión. Se paga por **transferencia bancaria** a la cuenta de la Empresa que indica la factura, dentro de los 30 días corridos siguientes a recibirla.
+**12.3.** El plan pagado se paga por adelantado y se activa cuando la Empresa recibe el pago de todo el plazo contratado. No se devuelve por no usarlo. La factura se emite en pesos, al dólar observado del día de emisión. Se paga por **transferencia bancaria** a la cuenta de la Empresa que indica la factura, dentro de los 30 días corridos siguientes a recibirla.
 
 **12.4.** Si la factura tiene un error, la Institución lo reclama dentro de los 8 días corridos siguientes a recibirla.
 
@@ -207,13 +209,15 @@ d) falta un pago por más de 30 días corridos después de un aviso escrito.
 
 ### 16. Duración y término
 
-**16.1.** El plazo está en la Orden de Servicio. Solo se renueva si ambas partes lo acuerdan por escrito.
+**16.1.** El plazo está en la Orden de Servicio. El piloto dura al menos 3 meses y el plan pagado, al menos 12. Solo se renueva si ambas partes lo acuerdan por escrito.
 
-**16.2.** La Institución puede terminar en cualquier momento con 30 días corridos de aviso. La Empresa devuelve lo pagado por el tiempo que no se usó.
+**16.2.** La Institución puede terminar en cualquier momento con 30 días corridos de aviso. El piloto se deja sin costo. En el plan pagado, la Empresa no devuelve lo pagado por el resto del plazo, salvo en los casos de 16.5.
 
 **16.3.** Cualquiera de las partes puede terminar si la otra incumple algo grave y no lo corrige en 15 días hábiles desde el aviso escrito.
 
 **16.4.** Si la Empresa deja de ofrecer Kiñe, avisa con 6 meses y mantiene el servicio hasta el fin del período académico que corresponda.
+
+**16.5.** La Empresa devuelve lo pagado por el tiempo que no se usó si el contrato termina por su incumplimiento grave, porque deja de ofrecer Kiñe, o en los casos en que estos Términos, el DPA o la Política de Propiedad Intelectual lo indican.
 
 ### 17. Los datos al terminar
 
