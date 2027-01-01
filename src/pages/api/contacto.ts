@@ -63,13 +63,13 @@ export async function POST({ request, clientAddress }: APIContext): Promise<Resp
 
   const nombre = limpiar(datos.nombre, 120);
   const correo = limpiar(datos.correo, 200);
-  const universidad = limpiar(datos.universidad, 160);
+  const institucion = limpiar(datos.institucion, 160);
   const telefono = limpiar(datos.telefono, 40);
   const comentario = limpiar(datos.mensaje, 1700);
 
   if (nombre.length < 2) return responder(400, 'Falta tu nombre.');
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(correo)) return responder(400, 'Ese correo no se ve bien escrito.');
-  if (universidad.length < 2) return responder(400, 'Falta tu universidad.');
+  if (institucion.length < 2) return responder(400, 'Falta tu institución.');
   if (telefono.replace(/\D/g, '').length < 8) return responder(400, 'Revisa el teléfono: faltan dígitos.');
 
   const { CONTACTO_SECRETO, TURNSTILE_SECRETO, CONTACTO_URL } = process.env;
@@ -79,8 +79,8 @@ export async function POST({ request, clientAddress }: APIContext): Promise<Resp
   }
   if (!(await esPersona(TURNSTILE_SECRETO, datos['cf-turnstile-response'], ip))) return noVerificado();
 
-  // La API no tiene campo de universidad: va al principio del mensaje.
-  const mensaje = [`Solicitud de demo de Kiñe. Universidad: ${universidad}.`, comentario].filter(Boolean).join(' ');
+  // La API no tiene campo de institución: va al principio del mensaje.
+  const mensaje = [`Solicitud de demo de Kiñe. Institución: ${institucion}.`, comentario].filter(Boolean).join(' ');
   const cuerpo = JSON.stringify({ nombre, telefono, correo, mensaje, ip });
   const momento = String(Math.floor(Date.now() / 1000));
 

@@ -2,7 +2,7 @@
 titulo: "Términos y Condiciones de Kiñe"
 descripcion: "Condiciones para las instituciones y reglas para quienes usan Kiñe."
 version: 1
-actualizado: 2026-12-29
+actualizado: 2026-12-31
 vigente: false
 ---
 
@@ -10,9 +10,9 @@ vigente: false
 
 ### 1. Partes
 
-**1.1.** Estas condiciones regulan el servicio Kiñe entre **Coworkers SpA**, RUT 78.508.844-1, con domicilio en Concepción, representada por su gerente general, Matías Javier Maldonado Águila (la «Empresa»), y la institución educativa que firma el Contrato de Servicio (la «Institución»).
+**1.1.** Estas condiciones regulan el servicio Kiñe entre **Coworkers SpA**, RUT 78.508.844-1, con domicilio en Colo Colo 379, oficina 706, edificio Amanecer, Concepción, Chile, representada por su gerente general, Matías Javier Maldonado Águila (la «Empresa»), y la institución educativa que firma el Contrato de Servicio (la «Institución»).
 
-**1.2.** Quien firma por la Institución declara que puede obligarla.
+**1.2.** Quien firma por cada parte declara que puede obligarla y muestra el documento que lo prueba si la otra parte lo pide.
 
 ### 2. Definiciones
 
@@ -23,6 +23,8 @@ vigente: false
 - **Material:** los archivos y textos que la Institución o sus docentes suben o conectan.
 - **Contenido Generado:** mapas, resúmenes, preguntas, pautas y comentarios hechos con ayuda de la Plataforma, incluida la IA.
 - **Datos Personales:** los que se refieren a una persona identificada o identificable, también si están seudonimizados.
+- **Por escrito:** en papel o por correo electrónico entre los contactos de la Orden de Servicio.
+- **Días hábiles:** de lunes a viernes, sin contar feriados.
 - **DPA:** el Anexo de Tratamiento de Datos Personales. Se entrega junto con el Contrato de Servicio.
 
 ### 3. Documentos y prioridad
@@ -71,7 +73,7 @@ f) sincronización con el Moodle de la Institución mediante un complemento.
 
 **5.2.** Cada cuenta es personal y corresponde a una persona identificada:
 
-a) la primera vez que entra, la persona escribe o confirma su RUT, o su pasaporte si no tiene RUT;
+a) la primera vez que entra, la persona escribe o confirma su RUT, o su pasaporte si no tiene RUT. A estudiantes de establecimientos escolares no se les pide, según el anexo E del DPA;
 
 b) también acepta las reglas de la Parte B y recibe la Política de Privacidad. Sin este paso no se abre la aplicación;
 
@@ -111,7 +113,7 @@ f) extraer datos en masa con programas no autorizados.
 
 **7.4.** La Institución ofrece a sus estudiantes una forma de pedir que una persona revise una evaluación hecha por la IA.
 
-**7.5.** La Empresa no usa el Material, las respuestas ni los Datos Personales para entrenar modelos de IA.
+**7.5.** La Empresa no usa el Material, las respuestas ni los Datos Personales para entrenar, ajustar ni evaluar modelos de IA.
 
 **7.6.** La IA de Kiñe usa modelos de pesos abiertos en infraestructura que administra la Empresa. Antes de activarla, la Empresa informa a la Institución en qué país está. No se envía contenido a proveedores de IA externos. Para cambiarlo, la Empresa sigue las cláusulas 10 y 11 del DPA.
 
@@ -135,27 +137,27 @@ f) extraer datos en masa con programas no autorizados.
 
 **10.1.** La Empresa trata Datos Personales por cuenta de la Institución, según el DPA.
 
-**10.2.** La Empresa decide y responde por sí misma cuando administra este contrato, protege sus sistemas y mejora el producto dentro de los límites de la cláusula 13 del DPA.
+**10.2.** La Empresa decide y responde por sí misma cuando administra este contrato, protege sus sistemas, mejora el producto dentro de los límites de la cláusula 13 del DPA y prepara resultados para investigación según su cláusula 14.
 
 **10.3.** La Institución informa a sus docentes y estudiantes, y tiene una base legal para entregar sus datos. La Empresa le entrega un texto base para ese aviso.
 
-**10.4.** Aceptar estos Términos **no** es consentir métricas opcionales ni entregar datos en detalle para investigación. Eso se pide aparte.
+**10.4.** Aceptar estos Términos **no** es consentir la entrega de datos en detalle para investigación: eso se pide aparte a cada persona. La Institución decide si se mide el uso, y cada persona puede oponerse.
 
 ### 11. Investigación
 
-**11.1.** La Institución autoriza **una sola vez**, con este contrato, que la Empresa prepare resultados por grupo que no permitan volver a ninguna persona y los entregue a investigadores. No se pide una autorización por cada estudio.
+**11.1.** Si marca «Sí» en la Orden de Servicio, la Institución autoriza **una sola vez** que la Empresa prepare resultados por grupo que no permitan volver a ninguna persona y los entregue a investigadores. No se pide una autorización por cada estudio.
 
 **11.2.** Las reglas y límites están en la cláusula 14 del DPA. El detalle por persona, aunque lleve seudónimo, solo se entrega con el consentimiento de cada participante.
 
-**11.3.** La Institución puede marcar en la Orden de Servicio que no participa. El precio y el servicio no cambian.
+**11.3.** Si marca «No», no participa. El precio y el servicio no cambian. También puede retirarse después, según la cláusula 14.6 del DPA.
 
 ### 12. Precio y pago
 
-**12.1.** El servicio cuesta **2 dólares de Estados Unidos (USD) al mes por cada usuario**, más el IVA que corresponda. Se cobra el número de usuarios de la Orden de Servicio, por todos los meses del plazo contratado. Usuario es cada estudiante, docente o administrador de la Institución con cuenta activa.
+**12.1.** El servicio cuesta **2 dólares de Estados Unidos (USD) al mes por cada usuario**, más el IVA que corresponda. Se cobra el número de usuarios de la Orden de Servicio, por todos los meses del plazo contratado. Usuario es cada estudiante, docente o administrador que la Institución autoriza a usar Kiñe, use o no su cuenta.
 
 **12.2.** El piloto no se cobra y dura al menos 3 meses. Termina en la fecha de la Orden de Servicio y no pasa solo a un plan pagado.
 
-**12.3.** El plan pagado se paga por adelantado y se activa cuando la Empresa recibe el pago de todo el plazo contratado. No se devuelve por no usarlo. La factura se emite en pesos, al dólar observado del día de emisión. Se paga por **transferencia bancaria** a la cuenta de la Empresa que indica la factura, dentro de los 30 días corridos siguientes a recibirla.
+**12.3.** El plan pagado se paga por adelantado y se activa cuando la Empresa recibe el pago de todo el plazo contratado. **El plazo contratado empieza a contar ese día,** o en la fecha de inicio de la Orden de Servicio si es posterior. No se devuelve por no usarlo. La factura se emite en pesos, al último dólar observado publicado por el Banco Central al día de emisión. Se paga por **transferencia bancaria** a la cuenta de la Empresa que indica la factura, dentro de los 30 días corridos siguientes a recibirla.
 
 **12.4.** Si la factura tiene un error, la Institución lo reclama dentro de los 8 días corridos siguientes a recibirla.
 
@@ -164,6 +166,8 @@ f) extraer datos en masa con programas no autorizados.
 **12.6.** El precio no cambia durante el plazo contratado. Para una renovación, la Empresa informa el precio nuevo con 60 días corridos de anticipación y la Institución decide si renueva.
 
 **12.7.** La Empresa no cobra a docentes ni a estudiantes.
+
+**12.8. Aumento de cupo.** Si la Institución necesita más usuarios durante el plazo contratado, lo pide por escrito. La Empresa le informa el valor y, si la Institución lo acepta por escrito, emite la factura. El cupo aumenta cuando la Empresa recibe el pago; hasta entonces sigue el cupo contratado. Se paga el mismo precio por usuario y solo por el tiempo que queda del plazo contratado. El mes en curso se cobra en proporción a los días que quedan.
 
 ### 13. Nivel de servicio y soporte
 
@@ -197,19 +201,17 @@ a) hay un riesgo grave y actual para la seguridad;
 
 b) lo ordena una autoridad;
 
-c) se hace algo prohibido en 6.2 y no se corrige en 5 días hábiles desde el aviso. Con el contenido de la cláusula 23, la suspensión puede ser inmediata;
-
-d) falta un pago por más de 30 días corridos después de un aviso escrito.
+c) se hace algo prohibido en 6.2 y no se corrige en 5 días hábiles desde el aviso. Con el contenido de la cláusula 23, la suspensión puede ser inmediata.
 
 **15.2.** La Empresa avisa antes. En una urgencia, avisa y explica dentro de las 24 horas siguientes.
 
-**15.3.** Por falta de pago no suspende durante un período de evaluaciones informado por la Institución, ni impide sacar los datos.
+**15.3.** La falta de pago no suspende un servicio ya pagado: el plan y los aumentos de cupo se activan solo al recibir su pago. Una suspensión no impide a la Institución pedir sus datos.
 
 **15.4.** La suspensión termina cuando se corrige la causa.
 
 ### 16. Duración y término
 
-**16.1.** El plazo está en la Orden de Servicio. El piloto dura al menos 3 meses y el plan pagado, al menos 12. Solo se renueva si ambas partes lo acuerdan por escrito.
+**16.1.** El plazo está en la Orden de Servicio. El piloto se contrata por al menos 3 meses y el plan pagado, por al menos 12. Eso no impide terminar antes según 16.2. Solo se renueva si ambas partes lo acuerdan por escrito.
 
 **16.2.** La Institución puede terminar en cualquier momento con 30 días corridos de aviso. El piloto se deja sin costo. En el plan pagado, la Empresa no devuelve lo pagado por el resto del plazo, salvo en los casos de 16.5.
 
@@ -237,7 +239,7 @@ d) falta un pago por más de 30 días corridos después de un aviso escrito.
 
 **19.1.** Cada parte responde por los daños directos que cause al incumplir.
 
-**19.2.** El total de cada año no supera lo pagado por la Institución en los últimos 12 meses. En un piloto sin costo, el límite es lo que habría pagado por 12 meses al precio de 12.1.
+**19.2.** Lo que cada parte debe pagar por daños en un año no supera, en total, lo pagado por la Institución en los últimos 12 meses. En un piloto sin costo, el límite es lo que habría pagado por 12 meses al precio de 12.1. El precio del servicio no se cuenta como daño.
 
 **19.3.** El límite **no** se aplica a:
 
@@ -273,13 +275,19 @@ e) todo lo que la ley no permite limitar.
 
 ### 22. Comunicaciones, ley y tribunal
 
-**22.1.** Los avisos se envían por correo a los contactos de la Orden de Servicio.
+**22.1.** Los avisos se envían por correo a los contactos de la Orden de Servicio. Se consideran recibidos el día hábil siguiente, salvo que el correo sea rechazado. Cada parte avisa si cambia un contacto.
 
 **22.2.** Antes de demandar, las partes intentan resolver el conflicto durante 20 días hábiles. Eso no impide pedir medidas urgentes.
 
 **22.3.** Se aplica la ley chilena. Son competentes los tribunales de Concepción.
 
 **22.4.** La Institución recibe una copia completa de lo que firma.
+
+**22.5.** Ninguna parte traspasa este contrato sin permiso escrito de la otra.
+
+**22.6.** Si una cláusula no es válida, las demás siguen vigentes.
+
+**22.7.** Al terminar el contrato siguen vigentes las cláusulas 17, 18, 19, 22 y 24, y el DPA mientras la Empresa conserve datos.
 
 ### 23. Contenido prohibido
 
@@ -371,7 +379,7 @@ Tu institución contrató Kiñe para apoyar tus asignaturas. **Tú no pagas nada
 
 **10. Si no se cumplen las reglas,** primero avisamos. En un caso grave podemos bloquear la cuenta de inmediato y contarle a tu institución. Si parece un delito, podemos denunciarlo y cooperar con la PDI, el Ministerio Público y los tribunales. Puedes pedir que revisemos el bloqueo.
 
-**11. Tus datos.** La Política de Privacidad explica qué guardamos y qué puedes pedir. Leer estas reglas no es dar permiso para investigación ni para métricas opcionales: eso se pregunta aparte.
+**11. Tus datos.** La Política de Privacidad explica qué guardamos y qué puedes pedir. Tus respuestas y trabajos siguen siendo tuyos: solo nos permites guardarlos, mostrarlos a tus docentes y evaluarlos para que Kiñe funcione. Aceptar estas reglas no es dar permiso para entregar tus datos en detalle a una investigación: eso se pregunta aparte. Tu institución decide si se mide el uso, y puedes oponerte.
 
 **12. Tus derechos no cambian.** Ninguna regla de aquí te quita derechos que te da la ley.
 

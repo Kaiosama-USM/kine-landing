@@ -2,7 +2,7 @@
 titulo: "Política de Propiedad Intelectual de Kiñe"
 descripcion: "De quién es el material y cómo reclamar por una obra."
 version: 1
-actualizado: 2026-12-29
+actualizado: 2026-12-31
 vigente: false
 ---
 
@@ -90,7 +90,7 @@ e) reclama derechos sobre él.
 
 ## 8. Trabajos de estudiantes
 
-**8.1.** Las respuestas y trabajos se usan para enseñar, evaluar y dar retroalimentación en la asignatura.
+**8.1.** Las respuestas y trabajos son del estudiante. La Empresa solo puede guardarlos, mostrarlos a sus docentes y evaluarlos, también con la IA de Kiñe, para enseñar y dar retroalimentación en la asignatura. Cada estudiante lo permite al aceptar las reglas de uso.
 
 **8.2.** Usarlos como ejemplo, publicarlos o entregarlos para investigación requiere el permiso del estudiante, además de lo que diga el DPA.
 
@@ -114,7 +114,7 @@ e) reclama derechos sobre él.
 |---|---|
 | Representante para notificaciones | Matías Javier Maldonado Águila, gerente general |
 | Correo | [autoria@kiñe.cl](mailto:autoria@xn--kie-8ma.cl) |
-| Domicilio | Coworkers SpA, Concepción, Chile |
+| Domicilio | Coworkers SpA, Colo Colo 379, oficina 706, edificio Amanecer, Concepción, Chile |
 
 **10.2.** El aviso debe incluir: quién es y en qué calidad reclama, qué obra es, dónde está en Kiñe, por qué no hay permiso y cómo contactarlo.
 
